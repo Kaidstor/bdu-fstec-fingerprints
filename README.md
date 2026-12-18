@@ -42,6 +42,14 @@
 | Dr.Web Enterprise Security Suite | `drweb:enterprise_security_suite` | `48` | — | — | — |
 | Kaspersky Endpoint Security | `kaspersky:endpoint_security` | `1890` | — | — | — |
 | РЕД База Данных | `redsoft:red_database` | `1` | — | — | — |
+| ELMA365 | `elma:elma365` | — | — | ✅ | — |
+| FOQUZ | `foquz:foquz` | `17175` | — | — | — |
+| eDocLib | `eos:edoclib` | `540` | — | — | — |
+| Blitz Identity Provider | `reaksoft:blitz_identity_provider` | `842` | — | — | — |
+| Naumen SMP / Service Desk | `naumen:nsmp` | — | — | — | — |
+| Knomary TMS | `knomary:knomary_tms` | — | — | — | — |
+| RuDesktop | `rudesktop:rudesktop` | — | — | — | — |
+| CommuniGate Pro | `communigate:communigate_pro` | — | ✅ | — | — |
 
 ### Кандидаты в очереди (топ веб-продуктов БДУ без CVE)
 

@@ -175,6 +175,7 @@ def run_fixture_tests(fingerprints: dict[str, Any], errors: list[str]) -> int:
         ("header", "1C-Bitrix Site Manager (header)", "b-powered-by: Bitrix SM/22.0.100", "22.0.100"),
         ("header", "TrueConf Server (header)", "server: TrueConf Server/5.2.9", "5.2.9"),
         ("header", "UserGate NGFW (header)", "server: UserGate NGFW/7.1.0", "7.1.0"),
+        ("header", "CommuniGate Pro (header)", "server: CommuniGatePro/6.3.18", "6.3.18"),
         ("body", "Websoft HCM", '<script src="/scripts/wt-common.js?v=2023.2.500"></script>', "2023.2.500"),
         ("body", "Websoft HCM", "<title>Портал — WebSoft HCM 2023.2.500</title>", "2023.2.500"),
         ("body", "1C-Bitrix Site Manager", '<meta name="generator" content="Bitrix Site Manager 22.0.100" />', "22.0.100"),

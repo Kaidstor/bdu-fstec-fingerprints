@@ -98,5 +98,65 @@
     "product": "red_database",
     "registryNumbers": ["1"],
     "productPatterns": ["ред база данных"]
+  },
+  {
+    "part": "a",
+    "vendor": "elma",
+    "product": "elma365",
+    "registryNumbers": [],
+    "productPatterns": ["elma365", "elma 365"]
+  },
+  {
+    "part": "a",
+    "vendor": "foquz",
+    "product": "foquz",
+    "registryNumbers": ["17175"],
+    "productPatterns": ["foquz"]
+  },
+  {
+    "part": "a",
+    "vendor": "eos",
+    "product": "edoclib",
+    "registryNumbers": ["540"],
+    "productPatterns": ["edoclib"]
+  },
+  {
+    "part": "a",
+    "vendor": "reaksoft",
+    "product": "blitz_identity_provider",
+    "registryNumbers": ["842"],
+    "productPatterns": ["blitz identity provider"]
+  },
+  {
+    "part": "a",
+    "vendor": "naumen",
+    "product": "nsmp",
+    "registryNumbers": [],
+    "productPatterns": [
+      "naumen service management platform",
+      "naumen service desk",
+      "naumen smp"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "knomary",
+    "product": "knomary_tms",
+    "registryNumbers": [],
+    "productPatterns": ["knomary tms", "knomary"]
+  },
+  {
+    "part": "a",
+    "vendor": "rudesktop",
+    "product": "rudesktop",
+    "registryNumbers": [],
+    "productPatterns": ["rudesktop"]
+  },
+  {
+    "part": "a",
+    "vendor": "communigate",
+    "product": "communigate_pro",
+    "registryNumbers": [],
+    "productPatterns": ["communigate pro", "communigate"]
   }
 ]

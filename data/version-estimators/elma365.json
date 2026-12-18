@@ -1,0 +1,15 @@
+{
+  "cpe": "cpe:2.3:a:elma:elma365:*:*:*:*:*:*:*:*",
+  "displayName": "ELMA365 On-Premises",
+  "registryNumbers": [],
+  "notes": "On-Premises инсталляции ELMA365 отдают точную версию сборки в публичном JSON-файле /assets/config.json (поле onpremiseVersion при systemName === 'ELMA365').",
+  "assetDateStamps": [
+    {
+      "path": "/assets/config.json",
+      "regex": "\"onpremiseVersion\"\\s*:\\s*\"(20\\d{2}\\.\\d+(?:\\.\\d+)*)\"",
+      "dateFormats": ["YYYY-MM-DD"],
+      "alwaysProbed": true,
+      "notes": "Возвращает точную версию ELMA365 (например 2026.4.22) без аутентификации; запрашивать только при наличии маркеров starter.js и manifest.webmanifest / api/settings/global/theme на главной странице."
+    }
+  ]
+}

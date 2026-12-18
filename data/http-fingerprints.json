@@ -22,6 +22,11 @@
       "cpe": "cpe:2.3:a:usergate:usergate_ngfw:*:*:*:*:*:*:*:*",
       "regex": "^server:[ \\t]*UserGate(?:\\s+(?:NGFW|UTM))?[/\\s]+(\\d+\\.\\d+(?:\\.\\d+)*)",
       "regexEngine": "js"
+    },
+    "CommuniGate Pro (header)": {
+      "cpe": "cpe:2.3:a:communigate:communigate_pro:*:*:*:*:*:*:*:*",
+      "regex": "^server:[ \\t]*CommuniGatePro/(\\d+\\.\\d+(?:\\.\\d+)*)",
+      "regexEngine": "js"
     }
   },
   "body": {
