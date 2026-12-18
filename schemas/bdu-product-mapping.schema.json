@@ -1,0 +1,48 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "BDU FSTEC Product Mapping",
+  "description": "Сопоставление продуктов из выгрузки БДУ ФСТЭК России (vulxml.zip) с каноническими идентификаторами CPE 2.3.",
+  "type": "array",
+  "minItems": 1,
+  "items": {
+    "type": "object",
+    "required": ["part", "vendor", "product", "registryNumbers", "productPatterns"],
+    "additionalProperties": false,
+    "properties": {
+      "part": {
+        "type": "string",
+        "enum": ["a", "o", "h"],
+        "description": "Тип компонента CPE 2.3: a (application), o (operating system), h (hardware)."
+      },
+      "vendor": {
+        "type": "string",
+        "pattern": "^[a-z0-9][a-z0-9._-]*$",
+        "description": "Канонический вендор в формате ASCII CPE 2.3."
+      },
+      "product": {
+        "type": "string",
+        "pattern": "^[a-z0-9][a-z0-9._-]*$",
+        "description": "Каноническое имя продукта в формате ASCII CPE 2.3."
+      },
+      "registryNumbers": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "pattern": "^[0-9]+$"
+        },
+        "uniqueItems": true,
+        "description": "Номера продукта в Едином реестре российского ПО Минцифры (<registry_number> в vulxml.zip)."
+      },
+      "productPatterns": {
+        "type": "array",
+        "minItems": 1,
+        "items": {
+          "type": "string",
+          "minLength": 2
+        },
+        "uniqueItems": true,
+        "description": "Подстроки названия продукта в нижнем регистре для сопоставления <vulnerable_software><soft><name>."
+      }
+    }
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "header": {
+    "Websoft HCM (header)": {
+      "cpe": "cpe:2.3:a:websoft:websoft_hcm:*:*:*:*:*:*:*:*",
+      "regex": [
+        "^x-(?:websoft|webtutor)-version:[ \\t]*(20\\d{2}\\.\\d+(?:\\.\\d+)*)[ \\t]*$",
+        "^server:[ \\t]*(?:WebSoft(?:\\s+HCM)?|WebTutor)[/\\s]+(20\\d{2}\\.\\d+(?:\\.\\d+)*)"
+      ],
+      "regexEngine": "js"
+    },
+    "1C-Bitrix Site Manager (header)": {
+      "cpe": "cpe:2.3:a:1c-bitrix:bitrix_site_manager:*:*:*:*:*:*:*:*",
+      "regex": "^b-powered-by:[ \\t]*Bitrix SM/(\\d+\\.\\d+(?:\\.\\d+)*)",
+      "regexEngine": "js"
+    },
+    "TrueConf Server (header)": {
+      "cpe": "cpe:2.3:a:trueconf:trueconf_server:*:*:*:*:*:*:*:*",
+      "regex": "^server:[ \\t]*TrueConf(?:\\s+Server)?[/\\s]+(\\d+\\.\\d+(?:\\.\\d+)*)",
+      "regexEngine": "js"
+    },
+    "UserGate NGFW (header)": {
+      "cpe": "cpe:2.3:a:usergate:usergate_ngfw:*:*:*:*:*:*:*:*",
+      "regex": "^server:[ \\t]*UserGate(?:\\s+(?:NGFW|UTM))?[/\\s]+(\\d+\\.\\d+(?:\\.\\d+)*)",
+      "regexEngine": "js"
+    }
+  },
+  "body": {
+    "Websoft HCM": {
+      "cpe": "cpe:2.3:a:websoft:websoft_hcm:*:*:*:*:*:*:*:*",
+      "regex": [
+        "(?:WebSoft\\s+HCM|WebTutor)\\s+(?:v\\.?\\s*)?(20\\d{2}\\.\\d+(?:\\.\\d+)*)",
+        "scripts/(?:wt-common|wt_tools_web|wt-lp)\\.js\\?(?:[^\"'\\s>]*&)?(?:v|ver|version|build)=(20\\d{2}\\.\\d+(?:\\.\\d+)*)",
+        "[\"'](?:websoft|wt|spxml)_version[\"']\\s*[:=]\\s*[\"'](20\\d{2}\\.\\d+(?:\\.\\d+)*)[\"']"
+      ],
+      "regexEngine": "js",
+      "server": true
+    },
+    "1C-Bitrix Site Manager": {
+      "cpe": "cpe:2.3:a:1c-bitrix:bitrix_site_manager:*:*:*:*:*:*:*:*",
+      "regex": "<meta\\b(?=[^>]*\\bname=[\"']generator[\"'])(?=[^>]*\\bcontent=[\"']Bitrix Site Manager (\\d+\\.\\d+(?:\\.\\d+)*)[\"'])[^>]*>",
+      "regexEngine": "js",
+      "server": true
+    },
+    "TrueConf Server": {
+      "cpe": "cpe:2.3:a:trueconf:trueconf_server:*:*:*:*:*:*:*:*",
+      "regex": "TrueConf\\s+Server\\s+(?:v\\.?\\s*)?(\\d+\\.\\d+(?:\\.\\d+)*)",
+      "regexEngine": "js",
+      "server": true
+    },
+    "UserGate NGFW": {
+      "cpe": "cpe:2.3:a:usergate:usergate_ngfw:*:*:*:*:*:*:*:*",
+      "regex": "UserGate\\s+(?:NGFW|UTM)\\s+(?:v\\.?\\s*)?(\\d+\\.\\d+(?:\\.\\d+)*)",
+      "regexEngine": "js",
+      "server": true
+    },
+    "Netcat CMS": {
+      "cpe": "cpe:2.3:a:netcat:netcat:*:*:*:*:*:*:*:*",
+      "regex": "<meta\\b(?=[^>]*\\bname=[\"']generator[\"'])(?=[^>]*\\bcontent=[\"']NetCat\\s+(\\d+\\.\\d+(?:\\.\\d+)*)[\"'])[^>]*>",
+      "regexEngine": "js",
+      "server": true
+    }
+  }
+}

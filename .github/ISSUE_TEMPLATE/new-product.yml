@@ -1,0 +1,36 @@
+name: Добавить продукт из БДУ ФСТЭК
+description: Предложить маппинг и пассивные HTTP-сигнатуры для российского ПО из БДУ ФСТЭК России
+title: "[Product] "
+labels: ["new-product"]
+body:
+  - type: input
+    id: product_name
+    attributes:
+      label: Название продукта в БДУ ФСТЭК
+      placeholder: Например, FOQUZ / MikoPBX / Directum RX / Blitz Identity Provider
+    validations:
+      required: true
+  - type: input
+    id: registry_number
+    attributes:
+      label: Номер в Едином реестре российского ПО (<registry_number>)
+      placeholder: Например, 10522
+  - type: input
+    id: cpe
+    attributes:
+      label: Канонический CPE 2.3 (ASCII)
+      placeholder: cpe:2.3:a:vendor:product:*:*:*:*:*:*:*:*
+    validations:
+      required: true
+  - type: textarea
+    id: bdu_examples
+    attributes:
+      label: Примеры идентификаторов BDU:*
+      placeholder: BDU:2025-00295
+  - type: textarea
+    id: fingerprints
+    attributes:
+      label: Пассивные признаки (заголовки, HTML, статика)
+      description: Заголовки ответа, meta-теги, характерные пути/штампы в JS/CSS. Без указания приватных/клиентских доменов.
+    validations:
+      required: true

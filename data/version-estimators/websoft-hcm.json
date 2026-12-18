@@ -1,0 +1,80 @@
+{
+  "cpe": "cpe:2.3:a:websoft:websoft_hcm:*:*:*:*:*:*:*:*",
+  "displayName": "WebSoft HCM (WebTutor)",
+  "registryNumbers": ["10623"],
+  "notes": "Большинство публичных порталов WebSoft HCM за reverse-proxy не отдают явную строку версии в заголовках или HTML. Приблизительную ветку и дату сборки можно пассивно оценить по штампам // YYMMDD в первой строке статических JS/CSS и по версиям встроенных клиентских библиотек.",
+  "assetDateStamps": [
+    {
+      "path": "/scripts/wt-lp.js",
+      "regex": "^\\uFEFF?//\\s*(\\d{6,8})\\b",
+      "dateFormats": ["YYMMDD", "YYYYMMDD"],
+      "alwaysProbed": true,
+      "notes": "Отдаёт 200 даже если не подключён в <script> на главной странице; обновляется чаще других файлов."
+    },
+    {
+      "path": "/scripts/wt-common.js",
+      "regex": "^\\uFEFF?//\\s*(\\d{6,8})\\b",
+      "dateFormats": ["YYMMDD", "YYYYMMDD"],
+      "alwaysProbed": false,
+      "notes": "Подключён на большинстве порталов; в сборках с октября 2025 (// 251017) добавлена инициализация g_bMAUI / MAUI.Init()."
+    },
+    {
+      "path": "/scripts/main_functions.js",
+      "regex": "^\\uFEFF?//\\s*(\\d{6,8})\\b",
+      "dateFormats": ["YYMMDD", "YYYYMMDD"],
+      "alwaysProbed": false
+    },
+    {
+      "path": "/scripts/polyfills.js",
+      "regex": "^\\uFEFF?//\\s*(\\d{6,8})\\b",
+      "dateFormats": ["YYMMDD", "YYYYMMDD"],
+      "alwaysProbed": false,
+      "notes": "Появился в сборках конца 2022 года (штамп //221222)."
+    },
+    {
+      "path": "/wt-fonts.css",
+      "regex": "/\\*(\\d{6,8})\\*/",
+      "dateFormats": ["YYMMDD", "YYYYMMDD"],
+      "alwaysProbed": false,
+      "notes": "Появился в сборках конца 2022 года (штамп /*221212*/)."
+    }
+  ],
+  "bundledLibraryGenerations": [
+    {
+      "id": "webtutor-legacy-2014",
+      "estimatedEra": "2014-2019 (WebTutor 3.x)",
+      "libraries": {
+        "jquery": "1.7.2",
+        "qtip2": "2.2.0"
+      },
+      "absentAssets": [
+        "/scripts/tabulator/tabulator.js",
+        "/scripts/jsgrid/jsgrid.js",
+        "/scripts/polyfills.js"
+      ]
+    },
+    {
+      "id": "websoft-hcm-2022-2023",
+      "estimatedEra": "2022-2023 (WebSoft HCM 2022.x-2023.x)",
+      "libraries": {
+        "jquery": "3.5.1",
+        "tabulator": "5.0.7",
+        "jsgrid": "1.5.3",
+        "qtip2": "3.0.3"
+      },
+      "absentAssets": []
+    },
+    {
+      "id": "websoft-hcm-2024-plus",
+      "estimatedEra": "2024+ (WebSoft HCM 2024.2+)",
+      "libraries": {
+        "jquery": "3.7.1",
+        "jquery-ui": "1.14.0",
+        "tabulator": "5.5.2",
+        "jsgrid": "1.5.3",
+        "qtip2": "3.0.3"
+      },
+      "absentAssets": []
+    }
+  ]
+}

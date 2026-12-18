@@ -1,0 +1,102 @@
+[
+  {
+    "part": "a",
+    "vendor": "websoft",
+    "product": "websoft_hcm",
+    "registryNumbers": ["10623"],
+    "productPatterns": ["websoft hcm", "webtutor", "вебсофт"]
+  },
+  {
+    "part": "a",
+    "vendor": "1c-bitrix",
+    "product": "bitrix_site_manager",
+    "registryNumbers": ["35", "339", "340", "1478"],
+    "productPatterns": [
+      "1с-битрикс: управление сайтом",
+      "1c-bitrix",
+      "битрикс: управление сайтом"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "1c-bitrix",
+    "product": "bitrix24",
+    "registryNumbers": ["1086"],
+    "productPatterns": ["битрикс24", "bitrix24", "1с-битрикс24"]
+  },
+  {
+    "part": "a",
+    "vendor": "usergate",
+    "product": "usergate_ngfw",
+    "registryNumbers": ["1194"],
+    "productPatterns": [
+      "usergate next-generation firewall",
+      "usergate ngfw",
+      "usergate utm",
+      "usergate"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "securitycode",
+    "product": "continent",
+    "registryNumbers": ["2532"],
+    "productPatterns": ["континент", "апкш «континент»", "continent"]
+  },
+  {
+    "part": "a",
+    "vendor": "trueconf",
+    "product": "trueconf_server",
+    "registryNumbers": ["78"],
+    "productPatterns": ["trueconf server"]
+  },
+  {
+    "part": "a",
+    "vendor": "netcat",
+    "product": "netcat",
+    "registryNumbers": [],
+    "productPatterns": ["cms netcat", "netcat"]
+  },
+  {
+    "part": "a",
+    "vendor": "mikopbx",
+    "product": "mikopbx",
+    "registryNumbers": ["10522"],
+    "productPatterns": ["mikopbx"]
+  },
+  {
+    "part": "a",
+    "vendor": "directum",
+    "product": "directum_rx",
+    "registryNumbers": [],
+    "productPatterns": ["directum rx"]
+  },
+  {
+    "part": "a",
+    "vendor": "1c",
+    "product": "1c_enterprise",
+    "registryNumbers": ["8235"],
+    "productPatterns": ["1с:предприятие"]
+  },
+  {
+    "part": "a",
+    "vendor": "drweb",
+    "product": "enterprise_security_suite",
+    "registryNumbers": ["48"],
+    "productPatterns": ["dr.web enterprise security suite"]
+  },
+  {
+    "part": "a",
+    "vendor": "kaspersky",
+    "product": "endpoint_security",
+    "registryNumbers": ["1890"],
+    "productPatterns": ["kaspersky endpoint security"]
+  },
+  {
+    "part": "a",
+    "vendor": "redsoft",
+    "product": "red_database",
+    "registryNumbers": ["1"],
+    "productPatterns": ["ред база данных"]
+  }
+]
