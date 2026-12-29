@@ -3,17 +3,31 @@
     "part": "a",
     "vendor": "websoft",
     "product": "websoft_hcm",
-    "registryNumbers": ["10623"],
-    "productPatterns": ["websoft hcm", "webtutor", "вебсофт"]
+    "registryNumbers": [
+      "10623"
+    ],
+    "productPatterns": [
+      "websoft hcm",
+      "webtutor",
+      "вебсофт"
+    ]
   },
   {
     "part": "a",
     "vendor": "1c-bitrix",
     "product": "bitrix_site_manager",
-    "registryNumbers": ["35", "339", "340", "1478"],
+    "registryNumbers": [
+      "1478",
+      "339",
+      "340",
+      "35"
+    ],
+    "exactNames": [
+      "1с-битрикс: управление сайтом"
+    ],
     "productPatterns": [
-      "1с-битрикс: управление сайтом",
       "1c-bitrix",
+      "1с-битрикс: управление сайтом",
       "битрикс: управление сайтом"
     ]
   },
@@ -21,120 +35,187 @@
     "part": "a",
     "vendor": "1c-bitrix",
     "product": "bitrix24",
-    "registryNumbers": ["1086"],
-    "productPatterns": ["битрикс24", "bitrix24", "1с-битрикс24"]
+    "registryNumbers": [
+      "1086",
+      "25"
+    ],
+    "exactNames": [
+      "битрикс24"
+    ],
+    "productPatterns": [
+      "1с-битрикс24",
+      "bitrix24",
+      "битрикс24"
+    ]
   },
   {
     "part": "a",
     "vendor": "usergate",
     "product": "usergate_ngfw",
-    "registryNumbers": ["1194"],
+    "registryNumbers": [
+      "1194"
+    ],
     "productPatterns": [
+      "usergate",
       "usergate next-generation firewall",
       "usergate ngfw",
-      "usergate utm",
-      "usergate"
+      "usergate utm"
     ]
   },
   {
     "part": "a",
     "vendor": "securitycode",
     "product": "continent",
-    "registryNumbers": ["2532"],
-    "productPatterns": ["континент", "апкш «континент»", "continent"]
+    "registryNumbers": [
+      "2532"
+    ],
+    "productPatterns": [
+      "continent",
+      "апкш «континент»",
+      "континент"
+    ]
   },
   {
     "part": "a",
     "vendor": "trueconf",
     "product": "trueconf_server",
-    "registryNumbers": ["78"],
-    "productPatterns": ["trueconf server"]
+    "registryNumbers": [
+      "78"
+    ],
+    "productPatterns": [
+      "trueconf server"
+    ]
   },
   {
     "part": "a",
     "vendor": "netcat",
     "product": "netcat",
-    "registryNumbers": [],
-    "productPatterns": ["cms netcat", "netcat"]
+    "productPatterns": [
+      "cms netcat",
+      "netcat"
+    ]
   },
   {
     "part": "a",
     "vendor": "mikopbx",
     "product": "mikopbx",
-    "registryNumbers": ["10522"],
-    "productPatterns": ["mikopbx"]
+    "registryNumbers": [
+      "10522"
+    ],
+    "productPatterns": [
+      "mikopbx"
+    ]
   },
   {
     "part": "a",
     "vendor": "directum",
     "product": "directum_rx",
-    "registryNumbers": [],
-    "productPatterns": ["directum rx"]
+    "productPatterns": [
+      "directum rx"
+    ]
   },
   {
     "part": "a",
     "vendor": "1c",
     "product": "1c_enterprise",
-    "registryNumbers": ["8235"],
-    "productPatterns": ["1с:предприятие"]
+    "registryNumbers": [
+      "8235"
+    ],
+    "productPatterns": [
+      "1с:предприятие"
+    ]
   },
   {
     "part": "a",
     "vendor": "drweb",
     "product": "enterprise_security_suite",
-    "registryNumbers": ["48"],
-    "productPatterns": ["dr.web enterprise security suite"]
+    "registryNumbers": [
+      "48"
+    ],
+    "productPatterns": [
+      "dr.web enterprise security suite"
+    ]
   },
   {
     "part": "a",
     "vendor": "kaspersky",
     "product": "endpoint_security",
-    "registryNumbers": ["1890"],
-    "productPatterns": ["kaspersky endpoint security"]
+    "registryNumbers": [
+      "1890"
+    ],
+    "productPatterns": [
+      "kaspersky endpoint security"
+    ]
   },
   {
     "part": "a",
     "vendor": "redsoft",
     "product": "red_database",
-    "registryNumbers": ["1"],
-    "productPatterns": ["ред база данных"]
+    "registryNumbers": [
+      "1"
+    ],
+    "productPatterns": [
+      "ред база данных"
+    ]
   },
   {
     "part": "a",
     "vendor": "elma",
     "product": "elma365",
-    "registryNumbers": [],
-    "productPatterns": ["elma365", "elma 365"]
+    "productPatterns": [
+      "elma 365",
+      "elma365"
+    ]
   },
   {
     "part": "a",
     "vendor": "foquz",
     "product": "foquz",
-    "registryNumbers": ["17175"],
-    "productPatterns": ["foquz"]
+    "registryNumbers": [
+      "17175"
+    ],
+    "productPatterns": [
+      "foquz"
+    ]
   },
   {
     "part": "a",
     "vendor": "eos",
     "product": "edoclib",
-    "registryNumbers": ["540"],
-    "productPatterns": ["edoclib"]
+    "registryNumbers": [
+      "540"
+    ],
+    "exactNames": [
+      "edoclib"
+    ],
+    "productPatterns": [
+      "edoclib"
+    ]
   },
   {
     "part": "a",
     "vendor": "reaksoft",
     "product": "blitz_identity_provider",
-    "registryNumbers": ["842"],
-    "productPatterns": ["blitz identity provider"]
+    "registryNumbers": [
+      "842"
+    ],
+    "productPatterns": [
+      "blitz identity provider"
+    ]
   },
   {
     "part": "a",
     "vendor": "naumen",
     "product": "nsmp",
-    "registryNumbers": [],
+    "registryNumbers": [
+      "196"
+    ],
+    "exactNames": [
+      "naumen service desk"
+    ],
     "productPatterns": [
-      "naumen service management platform",
       "naumen service desk",
+      "naumen service management platform",
       "naumen smp"
     ]
   },
@@ -142,21 +223,2470 @@
     "part": "a",
     "vendor": "knomary",
     "product": "knomary_tms",
-    "registryNumbers": [],
-    "productPatterns": ["knomary tms", "knomary"]
+    "productPatterns": [
+      "knomary",
+      "knomary tms"
+    ]
   },
   {
     "part": "a",
     "vendor": "rudesktop",
     "product": "rudesktop",
-    "registryNumbers": [],
-    "productPatterns": ["rudesktop"]
+    "productPatterns": [
+      "rudesktop"
+    ]
   },
   {
     "part": "a",
     "vendor": "communigate",
     "product": "communigate_pro",
-    "registryNumbers": [],
-    "productPatterns": ["communigate pro", "communigate"]
+    "productPatterns": [
+      "communigate",
+      "communigate pro"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "rukovoditel",
+    "product": "rukovoditel",
+    "registryNumbers": [
+      "19783"
+    ],
+    "exactNames": [
+      "crm руководитель"
+    ],
+    "productPatterns": [
+      "crm руководитель",
+      "rukovoditel"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "webasyst",
+    "product": "webasyst",
+    "registryNumbers": [
+      "16065"
+    ],
+    "exactNames": [
+      "webasyst"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "webasyst",
+    "product": "shop-script",
+    "exactNames": [
+      "shop-script"
+    ],
+    "productPatterns": [
+      "webasyst shop-script"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "diafan",
+    "product": "diafan.cms",
+    "registryNumbers": [
+      "3068"
+    ],
+    "exactNames": [
+      "diafan.cms"
+    ],
+    "productPatterns": [
+      "diafan cms",
+      "diafan.cms"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "uveon",
+    "product": "termidesk",
+    "registryNumbers": [
+      "5317"
+    ],
+    "exactNames": [
+      "termidesk",
+      "диспетчер подключений виртуальных рабочих мест термидеск",
+      "термидеск"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "technokom",
+    "product": "autograph_web",
+    "exactNames": [
+      "autograph web"
+    ],
+    "productPatterns": [
+      "autograph web",
+      "autograph.web",
+      "автограф web",
+      "автограф.web"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "nis",
+    "product": "avreg",
+    "exactNames": [
+      "avreg"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "resolute",
+    "product": "gitflic",
+    "exactNames": [
+      "gitflic",
+      "gitflic (self-hosted / enterprise edition / atlas / saas)"
+    ],
+    "productPatterns": [
+      "gitflic atlas",
+      "gitflic enterprise edition",
+      "gitflic saas",
+      "gitflic self-hosted"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "perco",
+    "product": "perco_web",
+    "exactNames": [
+      "perco-web"
+    ],
+    "productPatterns": [
+      "perco web",
+      "perco-web"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "yougile",
+    "product": "yougile",
+    "registryNumbers": [
+      "7152"
+    ],
+    "exactNames": [
+      "yougile"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "datex-soft",
+    "product": "e-staff",
+    "registryNumbers": [
+      "5052"
+    ],
+    "exactNames": [
+      "e-staff"
+    ],
+    "productPatterns": [
+      "e-staff рекрутер"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "olimpoks",
+    "product": "olimpoks",
+    "registryNumbers": [
+      "1931"
+    ],
+    "exactNames": [
+      "olimpoks",
+      "олимпокс",
+      "олимпокс: предприятие"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "keysystems",
+    "product": "web_torgi_ks",
+    "registryNumbers": [
+      "878"
+    ],
+    "exactNames": [
+      "web-торги кс"
+    ],
+    "productPatterns": [
+      "web-торги кс",
+      "web-торги-кс",
+      "кс торги",
+      "кс-торги"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "ispsystem",
+    "product": "vmmanager",
+    "registryNumbers": [
+      "9662"
+    ],
+    "exactNames": [
+      "vmmanager",
+      "vmmanager 6"
+    ],
+    "productPatterns": [
+      "vmmanager 6"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "orionsoft",
+    "product": "zvirt",
+    "exactNames": [
+      "zvirt"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "wirenboard",
+    "product": "wiren_board",
+    "exactNames": [
+      "wiren board (wb6 / wb67 / wb7 / wb8)"
+    ],
+    "productPatterns": [
+      "wiren board"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "umi-cms",
+    "product": "umi_cms",
+    "exactNames": [
+      "umi cms"
+    ],
+    "productPatterns": [
+      "umi.cms"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "cs-cart",
+    "product": "cs-cart",
+    "registryNumbers": [
+      "16247"
+    ],
+    "exactNames": [
+      "cs-cart multi-vendor"
+    ],
+    "productPatterns": [
+      "cs-cart"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "iva",
+    "product": "iva_mcu",
+    "registryNumbers": [
+      "5563"
+    ],
+    "exactNames": [
+      "iva mcu"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "netams",
+    "product": "wnam",
+    "exactNames": [
+      "«wnam»",
+      "система управления беспроводным доступом «wnam»"
+    ],
+    "productPatterns": [
+      "netams wnam",
+      "беспроводным доступом «wnam»"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "testit",
+    "product": "test_it",
+    "registryNumbers": [
+      "6125"
+    ],
+    "exactNames": [
+      "test it"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "webim",
+    "product": "webim",
+    "registryNumbers": [
+      "7531"
+    ],
+    "exactNames": [
+      "webim"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "moodle",
+    "product": "moodle",
+    "exactNames": [
+      "moodle"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "amiro",
+    "product": "amiro.cms",
+    "exactNames": [
+      "amiro.cms"
+    ],
+    "productPatterns": [
+      "amiro cms"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "phpshop",
+    "product": "phpshop",
+    "exactNames": [
+      "phpshop"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "keysystems",
+    "product": "svod_smart",
+    "registryNumbers": [
+      "617"
+    ],
+    "exactNames": [
+      "свод-смарт"
+    ],
+    "productPatterns": [
+      "svod-smart",
+      "свод-смарт"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "directum",
+    "product": "directum",
+    "registryNumbers": [
+      "4499"
+    ],
+    "exactNames": [
+      "directum"
+    ],
+    "productPatterns": [
+      "directum 5",
+      "directum webaccess"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "ditm",
+    "product": "opac_global",
+    "exactNames": [
+      "opac-global"
+    ],
+    "productPatterns": [
+      "opac global",
+      "opac-global"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "infotecs",
+    "product": "vipnet_coordinator",
+    "exactNames": [
+      "vipnet coordinator hw"
+    ],
+    "productPatterns": [
+      "vipnet coordinator hw"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "bpmsoft",
+    "product": "bpmsoft",
+    "registryNumbers": [
+      "17372"
+    ],
+    "exactNames": [
+      "bpmsoft"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "alternativa_soft",
+    "product": "platypus_js",
+    "registryNumbers": [
+      "2178"
+    ],
+    "exactNames": [
+      "platypus.js"
+    ],
+    "productPatterns": [
+      "platypus.js",
+      "platypusjs"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "hostcms",
+    "product": "hostcms",
+    "registryNumbers": [
+      "24161"
+    ],
+    "exactNames": [
+      "hostcms"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "ispsystem",
+    "product": "billmanager",
+    "registryNumbers": [
+      "15606"
+    ],
+    "exactNames": [
+      "billmanager",
+      "billmanager 6"
+    ],
+    "productPatterns": [
+      "billmanager 6"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "kbpublisher",
+    "product": "kbpublisher",
+    "exactNames": [
+      "kbpublisher"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "r7_office",
+    "product": "r7_office_server",
+    "registryNumbers": [
+      "5318"
+    ],
+    "exactNames": [
+      "р7-офис. профессиональный (серверная версия)",
+      "р7-офис. профессиональный (серверная версия)."
+    ],
+    "productPatterns": [
+      "корпоративный сервер р7-офис",
+      "р7-офис серверная версия",
+      "р7-офис. профессиональный (серверная версия)"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "freescout",
+    "product": "freescout",
+    "exactNames": [
+      "freescout"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "nagios",
+    "product": "nagios_xi",
+    "exactNames": [
+      "nagios xi"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "zabbix",
+    "product": "zabbix",
+    "exactNames": [
+      "zabbix"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "microsoft",
+    "product": "exchange_server",
+    "exactNames": [
+      "exchange server",
+      "exchange web services (ews)",
+      "microsoft exchange server"
+    ],
+    "vendorPatterns": [
+      "microsoft"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "vinteo",
+    "product": "video_core",
+    "exactNames": [
+      "vinteo",
+      "vinteo server"
+    ],
+    "productPatterns": [
+      "vinteo server"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "amazon",
+    "product": "opensearch",
+    "exactNames": [
+      "opensearch"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "serv-u",
+    "product": "serv-u",
+    "exactNames": [
+      "serv-u",
+      "serv-u file server"
+    ],
+    "productPatterns": [
+      "serv-u file server",
+      "serv-u managed file transfer"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "proxmox",
+    "product": "proxmox_mail_gateway",
+    "exactNames": [
+      "proxmox mail gateway"
+    ],
+    "productPatterns": [
+      "proxmox mail gateway"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "vmware",
+    "product": "vcenter_server",
+    "exactNames": [
+      "vmware vcenter server"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "foswiki",
+    "product": "foswiki",
+    "exactNames": [
+      "foswiki"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "sap",
+    "product": "netweaver_portal",
+    "exactNames": [
+      "sap netweaver enterprise portal",
+      "sap netweaver portal"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "mongodb",
+    "product": "mongodb",
+    "exactNames": [
+      "mongodb"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "yealink",
+    "product": "yealink_meeting_server",
+    "exactNames": [
+      "yealink meeting server"
+    ],
+    "productPatterns": [
+      "yealink meeting server"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "onlyoffice",
+    "product": "document_server",
+    "exactNames": [
+      "onlyoffice docs",
+      "onlyoffice document server"
+    ],
+    "productPatterns": [
+      "onlyoffice document server",
+      "onlyoffice documentserver"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "teampass",
+    "product": "teampass",
+    "exactNames": [
+      "teampass"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "tinode",
+    "product": "tinode_chat",
+    "exactNames": [
+      "tinode",
+      "tinode chat"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "lighttpd",
+    "product": "lighttpd",
+    "exactNames": [
+      "lighttpd"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "nodejs",
+    "product": "node.js",
+    "exactNames": [
+      "node.js",
+      "nodejs"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "sap",
+    "product": "netweaver_application_server",
+    "exactNames": [
+      "sap netweaver application server",
+      "sap netweaver java application server"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "fortinet",
+    "product": "fortianalyzer",
+    "exactNames": [
+      "fortianalyzer"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "fortinet",
+    "product": "fortimanager",
+    "exactNames": [
+      "fortimanager"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "ntop",
+    "product": "ntopng",
+    "exactNames": [
+      "ntopng"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "wordpress",
+    "product": "wordpress",
+    "exactNames": [
+      "wordpress"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "spip",
+    "product": "spip",
+    "exactNames": [
+      "spip"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "cacti",
+    "product": "cacti",
+    "exactNames": [
+      "cacti"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "zoneminder",
+    "product": "zoneminder",
+    "exactNames": [
+      "zoneminder"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "vbulletin",
+    "product": "vbulletin",
+    "exactNames": [
+      "vbulletin"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "ivanti",
+    "product": "connect_secure",
+    "exactNames": [
+      "pulse connect secure"
+    ],
+    "productPatterns": [
+      "ivanti connect secure",
+      "pulse connect secure"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "apnotic",
+    "product": "password_pusher",
+    "exactNames": [
+      "password pusher"
+    ],
+    "productPatterns": [
+      "password pusher"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "redislabs",
+    "product": "redis",
+    "exactNames": [
+      "redis"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "salesagility",
+    "product": "suitecrm",
+    "exactNames": [
+      "suitecrm"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "postgresql",
+    "product": "postgresql",
+    "exactNames": [
+      "postgresql"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "squid-cache",
+    "product": "squid",
+    "exactNames": [
+      "squid"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "openbsd",
+    "product": "openssh",
+    "exactNames": [
+      "openssh",
+      "openssh server"
+    ],
+    "vendorPatterns": [
+      "openbsd"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "ccfos",
+    "product": "nightingale",
+    "exactNames": [
+      "nightingale"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "apache",
+    "product": "http_server",
+    "exactNames": [
+      "apache http server",
+      "http server"
+    ],
+    "vendorPatterns": [
+      "apache software foundation"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "adobe",
+    "product": "experience_manager",
+    "exactNames": [
+      "adobe experience manager"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "lers",
+    "product": "lers_uchet",
+    "exactNames": [
+      "лэрс учёт"
+    ],
+    "productPatterns": [
+      "лэрс учет",
+      "лэрс учёт"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "eos",
+    "product": "delo",
+    "exactNames": [
+      "сэд «дело»"
+    ],
+    "productPatterns": [
+      "дело-web",
+      "сэд «дело»",
+      "сэд дело"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "intec",
+    "product": "intec_core",
+    "exactNames": [
+      "intec.core"
+    ],
+    "productPatterns": [
+      "intec.core"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "gramax",
+    "product": "gramax",
+    "registryNumbers": [
+      "23166"
+    ],
+    "exactNames": [
+      "gramax"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "sotbit",
+    "product": "origami",
+    "exactNames": [
+      "сотбит: оригами"
+    ],
+    "productPatterns": [
+      "сотбит: оригами"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "creatio",
+    "product": "crm_creatio",
+    "exactNames": [
+      "creatio",
+      "terrasoft"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "aspro",
+    "product": "aspro_optimus",
+    "registryNumbers": [
+      "13307"
+    ],
+    "exactNames": [
+      "аспро: оптимус - интернет-магазин"
+    ],
+    "productPatterns": [
+      "аспро: оптимус"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "aspro",
+    "product": "aspro_mshop",
+    "registryNumbers": [
+      "16103"
+    ],
+    "exactNames": [
+      "аспро: маркет - адаптивный интернет-магазин"
+    ],
+    "productPatterns": [
+      "аспро: маркет"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "aspro",
+    "product": "aspro_lite",
+    "registryNumbers": [
+      "14990"
+    ],
+    "exactNames": [
+      "аспро: лайтшоп"
+    ],
+    "productPatterns": [
+      "аспро: лайтшоп"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "aspro",
+    "product": "aspro_allcorp3",
+    "registryNumbers": [
+      "11431"
+    ],
+    "exactNames": [
+      "аспро: корпоративный сайт 3.0"
+    ],
+    "productPatterns": [
+      "аспро: корпоративный сайт 3.0"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "aspro",
+    "product": "aspro_allcorp2",
+    "registryNumbers": [
+      "13579"
+    ],
+    "exactNames": [
+      "аспро: корпоративный сайт 2.0"
+    ],
+    "productPatterns": [
+      "aspro: allcorp2",
+      "аспро: корпоративный сайт 2.0"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "aspro",
+    "product": "aspro_allcorp",
+    "registryNumbers": [
+      "18635"
+    ],
+    "exactNames": [
+      "аспро: корпоративный сайт"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "aspro",
+    "product": "aspro_next",
+    "registryNumbers": [
+      "13298"
+    ],
+    "exactNames": [
+      "аспро: next"
+    ],
+    "productPatterns": [
+      "aspro: next",
+      "аспро: next"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "aspro",
+    "product": "aspro_max",
+    "registryNumbers": [
+      "13291"
+    ],
+    "exactNames": [
+      "аспро: максимум"
+    ],
+    "productPatterns": [
+      "aspro: max",
+      "аспро: максимум"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "sotbit",
+    "product": "b2b_cabinet",
+    "registryNumbers": [
+      "20978"
+    ],
+    "exactNames": [
+      "сотбит: b2b"
+    ],
+    "productPatterns": [
+      "sotbit.b2bcabinet",
+      "sotbit: b2b",
+      "сотбит: b2b"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "webserver_llc",
+    "product": "angie",
+    "exactNames": [
+      "angie",
+      "angie pro"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "foresight",
+    "product": "analytics_platform",
+    "registryNumbers": [
+      "5307"
+    ],
+    "exactNames": [
+      "форсайт. аналитическая платформа"
+    ],
+    "productPatterns": [
+      "foresight analytics platform",
+      "форсайт. аналитическая платформа"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "vzljot",
+    "product": "vzljot_sp",
+    "registryNumbers": [
+      "24297"
+    ],
+    "exactNames": [
+      "взлет сп",
+      "программный комплекс «взлет сп»"
+    ],
+    "vendorPatterns": [
+      "vzljot",
+      "взлет",
+      "взлёт"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "intravision",
+    "product": "intraservice",
+    "registryNumbers": [
+      "2895"
+    ],
+    "exactNames": [
+      "intraservice"
+    ],
+    "vendorPatterns": [
+      "intravision",
+      "интравижн"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "ideaplatform",
+    "product": "idea_platform_service_manager",
+    "exactNames": [
+      "idea platform service manager",
+      "ip service manager"
+    ],
+    "vendorPatterns": [
+      "idea platform",
+      "ideaplatform",
+      "айпи"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "visiology",
+    "product": "visiology_bi",
+    "registryNumbers": [
+      "4135"
+    ],
+    "exactNames": [
+      "visiology bi"
+    ],
+    "vendorPatterns": [
+      "visiology",
+      "визиолоджи"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "readyscript",
+    "product": "readyscript",
+    "exactNames": [
+      "readyscript"
+    ],
+    "vendorPatterns": [
+      "readyscript",
+      "полторанин"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "barsgroup",
+    "product": "bars_web_svody",
+    "registryNumbers": [
+      "940"
+    ],
+    "exactNames": [
+      "барс.web-своды"
+    ],
+    "vendorPatterns": [
+      "bars",
+      "барс груп"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "hypermethod",
+    "product": "elearning_server",
+    "registryNumbers": [
+      "3613"
+    ],
+    "exactNames": [
+      "elearning server",
+      "elearning server 4g",
+      "elearning server 5g"
+    ],
+    "vendorPatterns": [
+      "hypermethod",
+      "гиперметод",
+      "ленвэа"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "myoffice",
+    "product": "squadus",
+    "exactNames": [
+      "mysquadus",
+      "squadus",
+      "мойсквадус"
+    ],
+    "vendorPatterns": [
+      "new cloud technologies",
+      "новые облачные технологии"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "nuxt",
+    "product": "og_image",
+    "exactNames": [
+      "nuxt og image"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "aquoid",
+    "product": "photonic",
+    "exactNames": [
+      "photonic",
+      "photonic plugin"
+    ],
+    "vendorPatterns": [
+      "aquoid"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "skyss",
+    "product": "arfa-cms",
+    "registryNumbers": [
+      "17412"
+    ],
+    "exactNames": [
+      "arfa-cms",
+      "арфа-cms"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "ispras",
+    "product": "svace",
+    "registryNumbers": [
+      "4047"
+    ],
+    "exactNames": [
+      "svace",
+      "svacer",
+      "статический анализатор svace"
+    ],
+    "vendorPatterns": [
+      "иванникова",
+      "исп ран"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "elnit",
+    "product": "j_irbis",
+    "registryNumbers": [
+      "1808"
+    ],
+    "exactNames": [
+      "j-irbis",
+      "j-ирбис",
+      "j-ирбис 2.0"
+    ],
+    "vendorPatterns": [
+      "elnit",
+      "эбнит"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "sotbit",
+    "product": "reviews",
+    "exactNames": [
+      "sotbit.reviews",
+      "sotbit: расширенные отзывы",
+      "сотбит: расширенные отзывы"
+    ],
+    "vendorPatterns": [
+      "sotbit",
+      "сотбит"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "sotbit",
+    "product": "regions",
+    "exactNames": [
+      "sotbit.regions",
+      "sotbit: мультирегиональность",
+      "сотбит: мультирегиональность"
+    ],
+    "vendorPatterns": [
+      "sotbit",
+      "сотбит"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "aspro",
+    "product": "aspro_allcorp3landscape",
+    "exactNames": [
+      "аспро: ландшафт 2.0"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "aspro",
+    "product": "aspro_allcorp3resort",
+    "exactNames": [
+      "аспро: курорт 2.0"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "aspro",
+    "product": "aspro_allcorp3stroy",
+    "exactNames": [
+      "аспро: стройка 2.0"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "aspro",
+    "product": "aspro_allcorp3digital",
+    "exactNames": [
+      "аспро: digital 2.0"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "aspro",
+    "product": "aspro_allcorp3metal",
+    "exactNames": [
+      "аспро: металл"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "aspro",
+    "product": "aspro_tires2",
+    "registryNumbers": [
+      "13757"
+    ],
+    "exactNames": [
+      "аспро: шины и диски 2.0"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "aspro",
+    "product": "aspro_allcorp3medc",
+    "exactNames": [
+      "аспро: медицинский центр 3.0"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "reaksoft",
+    "product": "esia_bridge",
+    "registryNumbers": [
+      "337"
+    ],
+    "exactNames": [
+      "esia-bridge"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "indigo_software",
+    "product": "indigo",
+    "registryNumbers": [
+      "28072"
+    ],
+    "exactNames": [
+      "indigo"
+    ],
+    "vendorPatterns": [
+      "indigo software technologies",
+      "алпатов"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "hrlink",
+    "product": "hrlink",
+    "exactNames": [
+      "hr-link",
+      "hrlink"
+    ],
+    "vendorPatterns": [
+      "hr-link",
+      "hrlink",
+      "инновации в управлении кадрами"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "citeck",
+    "product": "citeck_community",
+    "exactNames": [
+      "citeck community",
+      "citeck ecos"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "intravision",
+    "product": "intradesk",
+    "registryNumbers": [
+      "15705"
+    ],
+    "exactNames": [
+      "intradesk"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "megaplan",
+    "product": "megaplan",
+    "registryNumbers": [
+      "1941"
+    ],
+    "exactNames": [
+      "megaplan",
+      "«мегаплан»",
+      "мегаплан"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "pro32",
+    "product": "pro32_connect",
+    "exactNames": [
+      "pro32 connect"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "stik_pro",
+    "product": "shtab",
+    "registryNumbers": [
+      "14855"
+    ],
+    "exactNames": [
+      "shtab"
+    ],
+    "vendorPatterns": [
+      "стик про"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "metabase",
+    "product": "metabase",
+    "exactNames": [
+      "metabase"
+    ],
+    "vendorPatterns": [
+      "metabase"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "openremote",
+    "product": "openremote",
+    "exactNames": [
+      "openremote",
+      "openremote core"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "zohocorp",
+    "product": "manageengine_eventlog_analyzer",
+    "exactNames": [
+      "manageengine eventlog analyzer"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "rejetto",
+    "product": "http_file_server",
+    "exactNames": [
+      "http file server",
+      "http file server (hfs)",
+      "rejetto http file server"
+    ],
+    "vendorPatterns": [
+      "rejetto"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "adminer",
+    "product": "adminer",
+    "exactNames": [
+      "adminer"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "opensecurity",
+    "product": "mobile_security_framework",
+    "exactNames": [
+      "mobile security framework",
+      "mobile security framework (mobsf)"
+    ],
+    "vendorPatterns": [
+      "opensecurity"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "odoo",
+    "product": "odoo",
+    "exactNames": [
+      "odoo",
+      "odoo community edition",
+      "odoo enterprise edition"
+    ],
+    "vendorPatterns": [
+      "odoo"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "mongodb",
+    "product": "ops_manager",
+    "exactNames": [
+      "mongodb ops manager"
+    ],
+    "vendorPatterns": [
+      "mongodb"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "fudforum",
+    "product": "fudforum",
+    "exactNames": [
+      "fudforum"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "gitbucket",
+    "product": "gitbucket",
+    "exactNames": [
+      "gitbucket"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "zulip",
+    "product": "zulip_server",
+    "exactNames": [
+      "zulip",
+      "zulip server"
+    ],
+    "vendorPatterns": [
+      "kandra labs",
+      "zulip"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "sonatype",
+    "product": "nexus_repository_manager",
+    "exactNames": [
+      "nexus repository manager",
+      "nexus repository manager 3",
+      "sonatype nexus repository",
+      "sonatype nexus repository manager"
+    ],
+    "vendorPatterns": [
+      "sonatype"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "apache",
+    "product": "pinot",
+    "exactNames": [
+      "apache pinot",
+      "pinot"
+    ],
+    "vendorPatterns": [
+      "apache"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "evo",
+    "product": "evolution_cms",
+    "exactNames": [
+      "evolution cms"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "ibm",
+    "product": "websphere_application_server",
+    "exactNames": [
+      "ibm websphere application server",
+      "websphere application server"
+    ],
+    "vendorPatterns": [
+      "ibm"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "fortinet",
+    "product": "fortisiem",
+    "exactNames": [
+      "fortinet fortisiem",
+      "fortisiem"
+    ],
+    "vendorPatterns": [
+      "fortinet"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "mhsanaei",
+    "product": "3x-ui",
+    "exactNames": [
+      "3x-ui"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "gravitl",
+    "product": "netmaker",
+    "exactNames": [
+      "netmaker"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "zohocorp",
+    "product": "manageengine_servicedesk_plus",
+    "exactNames": [
+      "manageengine servicedesk plus",
+      "zoho manageengine servicedesk plus"
+    ],
+    "vendorPatterns": [
+      "manageengine",
+      "zoho"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "aiohttp",
+    "product": "aiohttp",
+    "exactNames": [
+      "aiohttp"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "vozlt",
+    "product": "nginx-module-vts",
+    "exactNames": [
+      "nginx vhost traffic status",
+      "nginx-module-vts"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "mediacms",
+    "product": "mediacms",
+    "exactNames": [
+      "mediacms"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "elementor",
+    "product": "website_builder",
+    "exactNames": [
+      "elementor website builder"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "sap",
+    "product": "businessobjects_business_intelligence_platform",
+    "exactNames": [
+      "sap business objects",
+      "sap business objects business intelligence",
+      "sap business objects business intelligence platform"
+    ],
+    "vendorPatterns": [
+      "sap"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "paloaltonetworks",
+    "product": "expedition",
+    "exactNames": [
+      "expedition"
+    ],
+    "vendorPatterns": [
+      "palo alto"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "sonicwall",
+    "product": "sma_100",
+    "exactNames": [
+      "sma 100"
+    ],
+    "vendorPatterns": [
+      "sonicwall"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "tibco",
+    "product": "jasperreports_server",
+    "exactNames": [
+      "jasperreports server",
+      "jasperreports server community edition"
+    ],
+    "vendorPatterns": [
+      "jaspersoft",
+      "tibco"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "cisco",
+    "product": "identity_services_engine",
+    "exactNames": [
+      "cisco identity services engine"
+    ],
+    "vendorPatterns": [
+      "cisco"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "gitea",
+    "product": "gitea",
+    "exactNames": [
+      "gitea"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "vestacp",
+    "product": "vesta_control_panel",
+    "exactNames": [
+      "vesta control panel",
+      "vestacp"
+    ],
+    "vendorPatterns": [
+      "vesta"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "rt-solar",
+    "product": "solar_appscreener",
+    "exactNames": [
+      "solar appscreener"
+    ],
+    "vendorPatterns": [
+      "rt-solar",
+      "solar",
+      "солар"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "sherparpa",
+    "product": "sherpa_orchestrator",
+    "registryNumbers": [
+      "8670"
+    ],
+    "exactNames": [
+      "sherpa orchestrator",
+      "sherpa rpa"
+    ],
+    "vendorPatterns": [
+      "sherpa",
+      "шерпа"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "makves",
+    "product": "dcap",
+    "registryNumbers": [
+      "6299"
+    ],
+    "exactNames": [
+      "makves dcap"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "instantcms",
+    "product": "instantcms",
+    "exactNames": [
+      "instantcms"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "playsms",
+    "product": "playsms",
+    "exactNames": [
+      "playsms"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "f5",
+    "product": "nginx",
+    "exactNames": [
+      "nginx"
+    ],
+    "vendorPatterns": [
+      "f5",
+      "nginx"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "google",
+    "product": "web_toolkit",
+    "exactNames": [
+      "google web toolkit",
+      "google web toolkit (gwt)"
+    ],
+    "vendorPatterns": [
+      "google"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "open-emr",
+    "product": "openemr",
+    "exactNames": [
+      "openemr"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "dnnsoftware",
+    "product": "dotnetnuke",
+    "exactNames": [
+      "dnn",
+      "dnn platform",
+      "dotnetnuke"
+    ],
+    "vendorPatterns": [
+      "dnn",
+      "dotnetnuke"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "gogs",
+    "product": "gogs",
+    "exactNames": [
+      "gogs"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "mariadb",
+    "product": "mariadb",
+    "exactNames": [
+      "mariadb",
+      "mariadb server"
+    ],
+    "vendorPatterns": [
+      "mariadb"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "elastic",
+    "product": "elasticsearch",
+    "exactNames": [
+      "elasticsearch"
+    ],
+    "vendorPatterns": [
+      "elastic"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "ghost",
+    "product": "ghost",
+    "exactNames": [
+      "ghost",
+      "ghost cms"
+    ],
+    "vendorPatterns": [
+      "ghost"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "isc",
+    "product": "bind",
+    "exactNames": [
+      "bind",
+      "bind 9",
+      "isc bind"
+    ],
+    "vendorPatterns": [
+      "internet systems consortium",
+      "isc"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "grafana",
+    "product": "grafana",
+    "exactNames": [
+      "grafana"
+    ],
+    "vendorPatterns": [
+      "grafana"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "strapi",
+    "product": "strapi",
+    "exactNames": [
+      "cms strapi",
+      "strapi"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "atlassian",
+    "product": "confluence",
+    "exactNames": [
+      "atlassian confluence",
+      "confluence",
+      "confluence data center",
+      "confluence server"
+    ],
+    "vendorPatterns": [
+      "atlassian"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "ganglia",
+    "product": "ganglia",
+    "exactNames": [
+      "ganglia"
+    ],
+    "vendorPatterns": [
+      "ganglia"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "litespeedtech",
+    "product": "litespeed_web_server",
+    "exactNames": [
+      "litespeed web server"
+    ],
+    "vendorPatterns": [
+      "litespeed"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "gemalto",
+    "product": "sentinel_license_manager",
+    "exactNames": [
+      "sentinel license manager"
+    ],
+    "vendorPatterns": [
+      "gemalto",
+      "safenet",
+      "thales"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "adobe",
+    "product": "coldfusion",
+    "exactNames": [
+      "adobe coldfusion",
+      "coldfusion"
+    ],
+    "vendorPatterns": [
+      "adobe"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "abcwww",
+    "product": "custom_form",
+    "exactNames": [
+      "модуль «настраиваемая форма обратной связи»",
+      "настраиваемая форма обратной связи"
+    ],
+    "vendorPatterns": [
+      "abcwww",
+      "абв сайт"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "andreyryabin",
+    "product": "sprint_editor",
+    "exactNames": [
+      "модуль «редактор для контент-менеджеров»"
+    ],
+    "vendorPatterns": [
+      "andreyryabin",
+      "андрей рябин",
+      "рябин андрей"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "fatpipeinc",
+    "product": "mpvpn",
+    "exactNames": [
+      "fatpipe mpvpn",
+      "mpvpn"
+    ],
+    "vendorPatterns": [
+      "fatpipe",
+      "fatpipe networks"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "jcode",
+    "product": "photocompare",
+    "exactNames": [
+      "модуль «фото до и после: сравнение изображений до/после»",
+      "фото до и после: сравнение изображений до/после"
+    ],
+    "vendorPatterns": [
+      "jcode",
+      "ратюков"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "moxa",
+    "product": "mxview",
+    "exactNames": [
+      "mxview"
+    ],
+    "vendorPatterns": [
+      "moxa"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "netgear",
+    "product": "d3600",
+    "exactNames": [
+      "d3600",
+      "netgear d3600"
+    ],
+    "vendorPatterns": [
+      "netgear"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "netgear",
+    "product": "d6000",
+    "exactNames": [
+      "d6000",
+      "netgear d6000"
+    ],
+    "vendorPatterns": [
+      "netgear"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "netgear",
+    "product": "d6100",
+    "exactNames": [
+      "d6100",
+      "netgear d6100"
+    ],
+    "vendorPatterns": [
+      "netgear"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "netgear",
+    "product": "d7800",
+    "exactNames": [
+      "d7800",
+      "netgear d7800"
+    ],
+    "vendorPatterns": [
+      "netgear"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "netgear",
+    "product": "dc112a",
+    "exactNames": [
+      "dc112a",
+      "netgear dc112a"
+    ],
+    "vendorPatterns": [
+      "netgear"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "netgear",
+    "product": "r6230",
+    "exactNames": [
+      "netgear r6230",
+      "r6230"
+    ],
+    "vendorPatterns": [
+      "netgear"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "netgear",
+    "product": "r6400",
+    "exactNames": [
+      "netgear r6400",
+      "r6400"
+    ],
+    "vendorPatterns": [
+      "netgear"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "netgear",
+    "product": "r6700v3",
+    "exactNames": [
+      "netgear r6700v3",
+      "r6700v3"
+    ],
+    "vendorPatterns": [
+      "netgear"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "netgear",
+    "product": "r7000",
+    "exactNames": [
+      "netgear r7000",
+      "r7000"
+    ],
+    "vendorPatterns": [
+      "netgear"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "netgear",
+    "product": "r7500v2",
+    "exactNames": [
+      "netgear r7500v2",
+      "r7500v2"
+    ],
+    "vendorPatterns": [
+      "netgear"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "netgear",
+    "product": "r7800",
+    "exactNames": [
+      "netgear r7800",
+      "r7800"
+    ],
+    "vendorPatterns": [
+      "netgear"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "netgear",
+    "product": "r8000",
+    "exactNames": [
+      "netgear r8000",
+      "r8000"
+    ],
+    "vendorPatterns": [
+      "netgear"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "netgear",
+    "product": "rbr20",
+    "exactNames": [
+      "netgear rbr20",
+      "rbr20"
+    ],
+    "vendorPatterns": [
+      "netgear"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "netgear",
+    "product": "rbr50",
+    "exactNames": [
+      "netgear rbr50",
+      "rbr50"
+    ],
+    "vendorPatterns": [
+      "netgear"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "netgear",
+    "product": "rbs20",
+    "exactNames": [
+      "netgear rbs20",
+      "rbs20"
+    ],
+    "vendorPatterns": [
+      "netgear"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "netgear",
+    "product": "rbs50",
+    "exactNames": [
+      "netgear rbs50",
+      "rbs50"
+    ],
+    "vendorPatterns": [
+      "netgear"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "netgear",
+    "product": "xr300",
+    "exactNames": [
+      "netgear xr300",
+      "xr300"
+    ],
+    "vendorPatterns": [
+      "netgear"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "openresty",
+    "product": "openresty",
+    "exactNames": [
+      "openresty"
+    ],
+    "vendorPatterns": [
+      "openresty",
+      "сообщество свободного программного обеспечения"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "openssl",
+    "product": "openssl",
+    "exactNames": [
+      "openssl"
+    ],
+    "vendorPatterns": [
+      "openssl"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "php",
+    "product": "php",
+    "exactNames": [
+      "ext/standard",
+      "ext/standart",
+      "php"
+    ],
+    "vendorPatterns": [
+      "php group"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "samba",
+    "product": "samba",
+    "exactNames": [
+      "samba"
+    ],
+    "vendorPatterns": [
+      "samba",
+      "samba team"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "zyxel",
+    "product": "nxc2500",
+    "exactNames": [
+      "nxc2500",
+      "zyxel nxc2500"
+    ],
+    "vendorPatterns": [
+      "zyxel"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "zyxel",
+    "product": "nxc5500",
+    "exactNames": [
+      "nxc5500",
+      "zyxel nxc5500"
+    ],
+    "vendorPatterns": [
+      "zyxel"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "zyxel",
+    "product": "uag2100",
+    "exactNames": [
+      "uag2100",
+      "zyxel uag2100"
+    ],
+    "vendorPatterns": [
+      "zyxel"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "zyxel",
+    "product": "uag4100",
+    "exactNames": [
+      "uag4100",
+      "zyxel uag4100"
+    ],
+    "vendorPatterns": [
+      "zyxel"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "zyxel",
+    "product": "usg110",
+    "exactNames": [
+      "usg110",
+      "zyxel usg110"
+    ],
+    "vendorPatterns": [
+      "zyxel"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "zyxel",
+    "product": "usg1100",
+    "exactNames": [
+      "usg1100",
+      "zyxel usg1100"
+    ],
+    "vendorPatterns": [
+      "zyxel"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "zyxel",
+    "product": "usg1900",
+    "exactNames": [
+      "usg1900",
+      "zyxel usg1900"
+    ],
+    "vendorPatterns": [
+      "zyxel"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "zyxel",
+    "product": "usg20-vpn",
+    "exactNames": [
+      "usg20-vpn",
+      "zyxel usg20-vpn"
+    ],
+    "vendorPatterns": [
+      "zyxel"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "zyxel",
+    "product": "usg20w-vpn",
+    "exactNames": [
+      "usg20w-vpn",
+      "zyxel usg20w-vpn"
+    ],
+    "vendorPatterns": [
+      "zyxel"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "zyxel",
+    "product": "usg210",
+    "exactNames": [
+      "usg210",
+      "zyxel usg210"
+    ],
+    "vendorPatterns": [
+      "zyxel"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "zyxel",
+    "product": "usg2200",
+    "exactNames": [
+      "usg2200",
+      "zywall usg 2200",
+      "zywall usg2200",
+      "zyxel usg2200"
+    ],
+    "vendorPatterns": [
+      "zyxel"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "zyxel",
+    "product": "usg2200-vpn",
+    "exactNames": [
+      "usg2200-vpn",
+      "zywall usg 2200-vpn",
+      "zywall usg2200-vpn",
+      "zyxel usg2200-vpn"
+    ],
+    "vendorPatterns": [
+      "zyxel"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "zyxel",
+    "product": "usg310",
+    "exactNames": [
+      "usg310",
+      "zywall usg 310",
+      "zywall usg310",
+      "zyxel usg310"
+    ],
+    "vendorPatterns": [
+      "zyxel"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "zyxel",
+    "product": "usg40",
+    "exactNames": [
+      "usg40",
+      "zywall usg 40",
+      "zywall usg40",
+      "zyxel usg40"
+    ],
+    "vendorPatterns": [
+      "zyxel"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "zyxel",
+    "product": "usg40w",
+    "exactNames": [
+      "usg40w",
+      "zywall usg 40w",
+      "zywall usg40w",
+      "zyxel usg40w"
+    ],
+    "vendorPatterns": [
+      "zyxel"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "zyxel",
+    "product": "usg60",
+    "exactNames": [
+      "usg60",
+      "zywall usg 60",
+      "zywall usg60",
+      "zyxel usg60"
+    ],
+    "vendorPatterns": [
+      "zyxel"
+    ]
+  },
+  {
+    "part": "a",
+    "vendor": "zyxel",
+    "product": "usg60w",
+    "exactNames": [
+      "usg60w",
+      "zywall usg 60w",
+      "zywall usg60w",
+      "zyxel usg60w"
+    ],
+    "vendorPatterns": [
+      "zyxel"
+    ]
   }
 ]

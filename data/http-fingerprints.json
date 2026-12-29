@@ -1,5 +1,10 @@
 {
   "header": {
+    "OpenSearch (header)": {
+      "cpe": "cpe:2.3:a:amazon:opensearch:*:*:*:*:*:*:*:*",
+      "regex": "x-opensearch-version:\\s*OpenSearch/([\\d.]+)",
+      "regexEngine": "js"
+    },
     "Websoft HCM (header)": {
       "cpe": "cpe:2.3:a:websoft:websoft_hcm:*:*:*:*:*:*:*:*",
       "regex": [
@@ -27,9 +32,53 @@
       "cpe": "cpe:2.3:a:communigate:communigate_pro:*:*:*:*:*:*:*:*",
       "regex": "^server:[ \\t]*CommuniGatePro/(\\d+\\.\\d+(?:\\.\\d+)*)",
       "regexEngine": "js"
+    },
+    "Angie (header)": {
+      "cpe": "cpe:2.3:a:webserver_llc:angie:*:*:*:*:*:*:*:*",
+      "regex": "^server:[ \\t]*Angie(?:[ \\t]+PRO)?/(\\d+\\.\\d+(?:\\.\\d+)*)",
+      "regexEngine": "js"
+    },
+    "AVReg avregd (header)": {
+      "cpe": "cpe:2.3:a:nis:avreg:*:*:*:*:*:*:*:*",
+      "regex": "^server:[ \\t]*avregd/(\\d+\\.\\d+[a-z0-9._-]*)",
+      "regexEngine": "js"
+    },
+    "Metabase (header)": {
+      "cpe": "cpe:2.3:a:metabase:metabase:*:*:*:*:*:*:*:*",
+      "regex": "^x-metabase-version:[ \\t]*v?(\\d+\\.\\d+\\.\\d+(?:\\.\\d+)?)[ \\t]*$",
+      "regexEngine": "js"
+    },
+    "Rejetto HTTP File Server (header)": {
+      "cpe": "cpe:2.3:a:rejetto:http_file_server:*:*:*:*:*:*:*:*",
+      "regex": "^server:[ \\t]*HFS[ \\t]+(\\d+\\.\\d+[a-z0-9._-]*)",
+      "regexEngine": "js"
+    },
+    "Sonatype Nexus Repository Manager (header)": {
+      "cpe": "cpe:2.3:a:sonatype:nexus_repository_manager:*:*:*:*:*:*:*:*",
+      "regex": "^server:[ \\t]*Nexus/(\\d+\\.\\d+\\.\\d+(?:-\\d+)?)(?:[ \\t]+\\((?:OSS|PRO|COMMUNITY)\\))?",
+      "regexEngine": "js"
+    },
+    "IBM WebSphere Application Server (header)": {
+      "cpe": "cpe:2.3:a:ibm:websphere_application_server:*:*:*:*:*:*:*:*",
+      "regex": "^server:[ \\t]*WebSphere Application Server/(\\d+\\.\\d+(?:\\.\\d+)*)",
+      "regexEngine": "js"
+    },
+    "aiohttp (header)": {
+      "cpe": "cpe:2.3:a:aiohttp:aiohttp:*:*:*:*:*:*:*:*",
+      "regex": "^server:[ \\t]*(?:Python/\\d+\\.\\d+(?:\\.\\d+)?[ \\t]+)?aiohttp/(\\d+\\.\\d+(?:\\.\\d+)*)",
+      "regexEngine": "js"
     }
   },
   "body": {
+    "OpenSearch": {
+      "cpe": "cpe:2.3:a:amazon:opensearch:*:*:*:*:*:*:*:*",
+      "regex": [
+        "\"distribution\"\\s*:\\s*\"opensearch\"[\\s\\S]{0,300}?\"number\"\\s*:\\s*\"([\\d.]+)\"",
+        "\"number\"\\s*:\\s*\"([\\d.]+)\"[\\s\\S]{0,300}?\"distribution\"\\s*:\\s*\"opensearch\""
+      ],
+      "regexEngine": "js",
+      "server": true
+    },
     "Websoft HCM": {
       "cpe": "cpe:2.3:a:websoft:websoft_hcm:*:*:*:*:*:*:*:*",
       "regex": [
@@ -42,7 +91,7 @@
     },
     "1C-Bitrix Site Manager": {
       "cpe": "cpe:2.3:a:1c-bitrix:bitrix_site_manager:*:*:*:*:*:*:*:*",
-      "regex": "<meta\\b(?=[^>]*\\bname=[\"']generator[\"'])(?=[^>]*\\bcontent=[\"']Bitrix Site Manager (\\d+\\.\\d+(?:\\.\\d+)*)[\"'])[^>]*>",
+      "regex": "<meta\\b(?=[^<>]{0,500}\\bname=[\"']generator[\"'])(?=[^<>]{0,500}\\bcontent=[\"']Bitrix Site Manager (\\d+\\.\\d+(?:\\.\\d+)*)[\"'])[^<>]{0,500}>",
       "regexEngine": "js",
       "server": true
     },
@@ -60,7 +109,247 @@
     },
     "Netcat CMS": {
       "cpe": "cpe:2.3:a:netcat:netcat:*:*:*:*:*:*:*:*",
-      "regex": "<meta\\b(?=[^>]*\\bname=[\"']generator[\"'])(?=[^>]*\\bcontent=[\"']NetCat\\s+(\\d+\\.\\d+(?:\\.\\d+)*)[\"'])[^>]*>",
+      "regex": "<meta\\b(?=[^<>]{0,500}\\bname=[\"']generator[\"'])(?=[^<>]{0,500}\\bcontent=[\"']NetCat\\s+(\\d+\\.\\d+(?:\\.\\d+)*)[\"'])[^<>]{0,500}>",
+      "regexEngine": "js",
+      "server": true
+    },
+    "Angie": {
+      "cpe": "cpe:2.3:a:webserver_llc:angie:*:*:*:*:*:*:*:*",
+      "regex": "<hr>\\s*<center>Angie(?:[ \\t]+PRO)?/(\\d+\\.\\d+(?:\\.\\d+)*)</center>",
+      "regexEngine": "js",
+      "server": true
+    },
+    "Rukovoditel CRM": {
+      "cpe": "cpe:2.3:a:rukovoditel:rukovoditel:*:*:*:*:*:*:*:*",
+      "regex": [
+        "Powered by\\s+(?:<a\\b[^<>]{0,200}>)?Rukovoditel(?:</a>)?\\s+(?:v\\.?\\s*)?(\\d+\\.\\d+(?:\\.\\d+)*)",
+        "(?:template/)?(?:css/default\\.css|css/skins/[^\"'\\s>]+|js/app\\.js)\\?v=(\\d+\\.\\d+(?:\\.\\d+)*)[\\s\\S]{0,2500}?index\\.php\\?module=users/login",
+        "index\\.php\\?module=users/login[\\s\\S]{0,2500}?(?:template/)?(?:css/default\\.css|css/skins/[^\"'\\s>]+|js/app\\.js)\\?v=(\\d+\\.\\d+(?:\\.\\d+)*)"
+      ],
+      "regexEngine": "js",
+      "server": true
+    },
+    "Webasyst": {
+      "cpe": "cpe:2.3:a:webasyst:webasyst:*:*:*:*:*:*:*:*",
+      "regex": "/wa-content/(?:js/jquery-wa|css/wa)/[^\"'\\s>]+\\?v=(\\d+\\.\\d+(?:\\.\\d+)*)",
+      "regexEngine": "js",
+      "server": true
+    },
+    "Shop-Script": {
+      "cpe": "cpe:2.3:a:webasyst:shop-script:*:*:*:*:*:*:*:*",
+      "regex": "/wa-apps/shop/(?:js|css)/[^\"'\\s>]+\\?v=(\\d+\\.\\d+(?:\\.\\d+)*)",
+      "regexEngine": "js",
+      "server": true
+    },
+    "DIAFAN.CMS": {
+      "cpe": "cpe:2.3:a:diafan:diafan.cms:*:*:*:*:*:*:*:*",
+      "regex": "<meta\\b(?=[^<>]{0,500}\\bname=[\"']generator[\"'])(?=[^<>]{0,500}\\bcontent=[\"']DIAFAN\\.CMS\\s+(\\d+\\.\\d+(?:\\.\\d+)*)[^\"']*[\"'])[^<>]{0,500}>",
+      "regexEngine": "js",
+      "server": true
+    },
+    "Termidesk": {
+      "cpe": "cpe:2.3:a:uveon:termidesk:*:*:*:*:*:*:*:*",
+      "regex": [
+        "/api/auth/v(\\d+\\.\\d+)/authenticators\\b",
+        "(?:Termidesk|Термидеск|authSmallName|/api/webui/)[\\s\\S]{0,1500}?/api/auth/v(\\d+\\.\\d+)/(?:legacy/login|login)\\b"
+      ],
+      "regexEngine": "js",
+      "server": true
+    },
+    "AutoGRAPH Web": {
+      "cpe": "cpe:2.3:a:technokom:autograph_web:*:*:*:*:*:*:*:*",
+      "regex": "\"title\"\\s*:\\s*\"AutoGRAPH API\"[\\s\\S]{0,200}?\"version\"\\s*:\\s*\"(20\\d{2}\\.\\d+(?:\\.\\d+)*)\"",
+      "regexEngine": "js",
+      "server": true
+    },
+    "Olimpoks": {
+      "cpe": "cpe:2.3:a:olimpoks:olimpoks:*:*:*:*:*:*:*:*",
+      "regex": "Номер\\s+версии:\\s*(\\d+\\.\\d+(?:\\.\\d+){1,2})\\s*(?:<[^>]{1,120}>\\s*){0,5}(?:©|&copy;)\\s*ООО\\s*[«\"']ТЕРМИКА[»\"']",
+      "regexEngine": "js",
+      "server": true
+    },
+    "Keysystems Web-Torgi KS": {
+      "cpe": "cpe:2.3:a:keysystems:web_torgi_ks:*:*:*:*:*:*:*:*",
+      "regex": "(?:КС[-\\s]Торги|WEB[-\\s]Торги[-\\s]КС)(?:\\.\\s*Версия|\\s+Версия)?\\s+(\\d+\\.\\d+\\.\\d+\\.\\d+)",
+      "regexEngine": "js",
+      "server": true
+    },
+    "Keysystems Svod-SMART": {
+      "cpe": "cpe:2.3:a:keysystems:svod_smart:*:*:*:*:*:*:*:*",
+      "regex": "СВОД-СМАРТ,?\\s+ВЕРСИЯ\\s+(\\d+\\.\\d+(?:\\.\\d+)+)",
+      "regexEngine": "js",
+      "server": true
+    },
+    "BPMSoft": {
+      "cpe": "cpe:2.3:a:bpmsoft:bpmsoft:*:*:*:*:*:*:*:*",
+      "regex": "BPMSoft\\.coreVersion\\s*=\\s*[\"'](\\d+\\.\\d+(?:\\.\\d+)*)(?:\\s+[^\"']{0,64})?[\"']",
+      "regexEngine": "js",
+      "server": true
+    },
+    "Creatio": {
+      "cpe": "cpe:2.3:a:creatio:crm_creatio:*:*:*:*:*:*:*:*",
+      "regex": "Terrasoft\\.coreVersion\\s*=\\s*[\"'](\\d+\\.\\d+(?:\\.\\d+)*)(?:\\s+[^\"']{0,64})?[\"']",
+      "regexEngine": "js",
+      "server": true
+    },
+    "Gramax": {
+      "cpe": "cpe:2.3:a:gramax:gramax:*:*:*:*:*:*:*:*",
+      "regex": [
+        "\\\\?\"buildVersion\\\\?\"\\s*:\\s*\\\\?\"(20\\d{2}\\.\\d+\\.\\d+-(?:docportal|web)(?:\\.\\d+)?)\\\\?\"",
+        "\\\\?\"version\\\\?\"\\s*:\\s*\\\\?\"(20\\d{2}\\.\\d+\\.\\d+-(?:docportal|web)(?:\\.\\d+)?)\\\\?\""
+      ],
+      "regexEngine": "js",
+      "server": true
+    },
+    "TeamPass": {
+      "cpe": "cpe:2.3:a:teampass:teampass:*:*:*:*:*:*:*:*",
+      "regex": [
+        "assets/css/teampass\\.css\\?v=(\\d+\\.\\d+(?:\\.\\d+)*)",
+        "assets/js/teampass-websocket\\.js\\?v=(\\d+\\.\\d+(?:\\.\\d+)*)"
+      ],
+      "regexEngine": "js",
+      "server": true
+    },
+    "Cacti": {
+      "cpe": "cpe:2.3:a:cacti:cacti:*:*:*:*:*:*:*:*",
+      "regex": "<div\\s+class=[\"']versionInfo[\"']>\\s*Version\\s+(\\d+\\.\\d+(?:\\.\\d+)*)\\s*\\|[^<]{0,120}The Cacti Group",
+      "regexEngine": "js",
+      "server": true
+    },
+    "Password Pusher": {
+      "cpe": "cpe:2.3:a:apnotic:password_pusher:*:*:*:*:*:*:*:*",
+      "regex": [
+        "https://(?:www\\.)?apnotic\\.com[^>]{0,200}>Apnotic</a>\\s*(?:&middot;|·)\\s*v(\\d+\\.\\d+\\.\\d+)",
+        "\"application_version\"\\s*:\\s*\"(\\d+\\.\\d+\\.\\d+)\"[\\s\\S]{0,200}?\"edition\"\\s*:\\s*\"(?:oss|pro)\"[\\s\\S]{0,300}?\"password_generator\""
+      ],
+      "regexEngine": "js",
+      "server": true
+    },
+    "IntraService": {
+      "cpe": "cpe:2.3:a:intravision:intraservice:*:*:*:*:*:*:*:*",
+      "regex": [
+        "<title>\\s*IntraService\\s+(\\d+\\.\\d+(?:\\.\\d+){1,2})\\s*</title>",
+        "<link\\b[^<>]{0,500}\\bhref=[\"'](?!(?:https?:)?//)/?themes/css/default(?:1280)?\\.css\\?updated=(\\d+\\.\\d+\\.\\d+(?:\\.\\d+)?)[\"'][\\s\\S]{0,1800}?globalSettings\\['JSDefaultDeadline'\\]"
+      ],
+      "regexEngine": "js",
+      "server": true
+    },
+    "BARS.Web-Svody": {
+      "cpe": "cpe:2.3:a:barsgroup:bars_web_svody:*:*:*:*:*:*:*:*",
+      "regex": [
+        "RIA\\.ScriptLoaderMask\\s*=\\s*['\"][^'\"]*/static/application/\\{0\\}\\?v=([2-9]\\d*\\.\\d+\\.\\d+\\.\\d+)['\"]",
+        "<link\\b[^<>]{0,500}\\bhref=[\"'](?!(?:https?:)?//)[^\"']*/static/ext/resources/css/ext-extplugins-all\\.css\\?v=([2-9]\\d*\\.\\d+\\.\\d+\\.\\d+)[\"'][\\s\\S]{0,2000}?RIA\\.ROOT_PATH\\s*="
+      ],
+      "regexEngine": "js",
+      "server": true
+    },
+    "INDIGO Testing System": {
+      "cpe": "cpe:2.3:a:indigo_software:indigo:*:*:*:*:*:*:*:*",
+      "regex": "<!--\\s*Система тестирования INDIGO\\s+v?(\\d+\\.\\d+(?:\\.\\d+)*),\\s*(?:©|&copy;)\\s*Indigo Software Technologies,\\s*https?://indigotech\\.ru/?\\s*-->",
+      "regexEngine": "js",
+      "server": true
+    },
+    "Megaplan": {
+      "cpe": "cpe:2.3:a:megaplan:megaplan:*:*:*:*:*:*:*:*",
+      "regex": [
+        "window\\.megaplanStaticHostUri\\s*=\\s*[\"'][^\"']*/r(\\d{4}\\.\\d+\\.\\d+)[\"']",
+        "<link\\b[^<>]{0,500}\\bhref=[\"'](?:(?:https?:)?//(?:[a-z0-9.-]*\\.)?megaplan\\.ru|(?!(?:https?:)?//)[^\"']*)/r(\\d{4}\\.\\d+\\.\\d+)/favicon\\.ico[\"']"
+      ],
+      "regexEngine": "js",
+      "server": true
+    },
+    "Metabase": {
+      "cpe": "cpe:2.3:a:metabase:metabase:*:*:*:*:*:*:*:*",
+      "regex": [
+        "<script\\b(?=[^<>]{0,500}\\bid=[\"']_metabaseBootstrap[\"'])[^<>]{0,500}>[^<]{0,16000}?\"version\"\\s*:\\s*\\{[^}]{0,300}?\"tag\"\\s*:\\s*\"v?(\\d+\\.\\d+\\.\\d+(?:\\.\\d+)?)\"",
+        "\"metabase-info\"[\\s\\S]{0,500}?\"tag\"\\s*:\\s*\"v?(\\d+\\.\\d+\\.\\d+(?:\\.\\d+)?)\""
+      ],
+      "regexEngine": "js",
+      "server": true
+    },
+    "Rejetto HTTP File Server": {
+      "cpe": "cpe:2.3:a:rejetto:http_file_server:*:*:*:*:*:*:*:*",
+      "regex": "\\bHFS\\s*=\\s*\\{\"VERSION\"\\s*:\\s*\"(\\d+\\.\\d+(?:\\.\\d+)?[a-z0-9._-]*)\"\\s*,\\s*\"API_VERSION\"\\s*:",
+      "regexEngine": "js",
+      "server": true
+    },
+    "Adminer": {
+      "cpe": "cpe:2.3:a:adminer:adminer:*:*:*:*:*:*:*:*",
+      "regex": [
+        "Adminer</a>\\s*<span\\s+class=[\"']version[\"']>(\\d+\\.\\d+(?:\\.\\d+)*)",
+        "partial\\(\\s*verifyVersion\\s*,\\s*['\"](\\d+\\.\\d+(?:\\.\\d+)*)['\"]",
+        "https://www\\.adminer\\.org/version/\\?current=(\\d+\\.\\d+(?:\\.\\d+)*)\\b"
+      ],
+      "regexEngine": "js",
+      "server": true
+    },
+    "MobSF": {
+      "cpe": "cpe:2.3:a:opensecurity:mobile_security_framework:*:*:*:*:*:*:*:*",
+      "regex": [
+        "<p\\s+class=[\"']home-version[\"']>\\s*Mobile Security Framework\\s*-\\s*MobSF\\s+v?(\\d+\\.\\d+(?:\\.\\d+)*)\\s*</p>",
+        "Mobile Security Framework\\s*-\\s*MobSF\\s*\\|[\\s\\S]{0,300}?opensecurity\\.in[\\s\\S]{0,200}?<b>Version</b>\\s*v?(\\d+\\.\\d+(?:\\.\\d+)*)"
+      ],
+      "regexEngine": "js",
+      "server": true
+    },
+    "Odoo": {
+      "cpe": "cpe:2.3:a:odoo:odoo:*:*:*:*:*:*:*:*",
+      "regex": "\"server_version\"\\s*:\\s*\"(\\d+\\.\\d+(?:\\.\\d+)?)(?:\\+e)?\"[\\s\\S]{0,200}?\"server_version_info\"",
+      "regexEngine": "js",
+      "server": true
+    },
+    "FUDforum": {
+      "cpe": "cpe:2.3:a:fudforum:fudforum:*:*:*:*:*:*:*:*",
+      "regex": "Powered by:\\s*FUDforum\\s+(\\d+\\.\\d+(?:\\.\\d+)*)\\.",
+      "regexEngine": "js",
+      "server": true
+    },
+    "Sonatype Nexus Repository Manager": {
+      "cpe": "cpe:2.3:a:sonatype:nexus_repository_manager:*:*:*:*:*:*:*:*",
+      "regex": "(?:src|href)=[\"'](?!(?:https?:)?//)[^\"']*/static/rapture/[^\"'\\s>]*\\?_v=(\\d+\\.\\d+\\.\\d+(?:-\\d+)?)&_e=(?:OSS|PRO|COMMUNITY)",
+      "regexEngine": "js",
+      "server": true
+    },
+    "3x-ui": {
+      "cpe": "cpe:2.3:a:mhsanaei:3x-ui:*:*:*:*:*:*:*:*",
+      "regex": "href=[\"'](?!(?:https?:)?//)[^\"']*assets/ant-design-vue/antd\\.min\\.css[\"'][\\s\\S]{0,600}?href=[\"'](?!(?:https?:)?//)[^\"']*assets/css/custom\\.min\\.css\\?(\\d+\\.\\d+\\.\\d+(?:-[a-z0-9.]+)?)[\"']",
+      "regexEngine": "js",
+      "server": true
+    },
+    "MediaCMS": {
+      "cpe": "cpe:2.3:a:mediacms:mediacms:*:*:*:*:*:*:*:*",
+      "regex": [
+        "MediaCMS\\.site\\s*=\\s*\\{[\\s\\S]{0,600}?\\bversion\\s*:\\s*['\"](\\d+\\.\\d+(?:\\.\\d+)*)['\"]",
+        "(?:MediaCMS\\.api\\s*=|MediaCMS\\[mediacms\\]\\[theme\\]\\[mode\\])[\\s\\S]{0,8000}?<(?:script|link)\\b[^<>]{0,500}\\b(?:src|href)=[\"'](?!(?:https?:)?//)[^\"']*/static/js/(?:_commons|base)\\.js\\?v=(\\d+\\.\\d+(?:\\.\\d+)*)[\"']"
+      ],
+      "regexEngine": "js",
+      "server": true
+    },
+    "Elementor Website Builder": {
+      "cpe": "cpe:2.3:a:elementor:website_builder:*:*:*:*:*:*:*:*",
+      "regex": [
+        "<meta\\b(?=[^<>]{0,500}\\bname=[\"']generator[\"'])(?=[^<>]{0,500}\\bcontent=[\"']Elementor\\s+(\\d+\\.\\d+(?:\\.\\d+)*)\\b[^\"']*[\"'])[^<>]{0,500}>",
+        "(?:src|href)=[\"'](?!(?:https?:)?//)[^\"']*/wp-content/plugins/elementor/assets/(?:js/frontend(?:-modules)?|css/frontend)(?:\\.min)?\\.(?:js|css)\\?[^\"']*\\bver=(\\d+\\.\\d+(?:\\.\\d+)*)\\b",
+        "var\\s+elementorFrontendConfig\\s*=\\s*\\{[\\s\\S]{0,600}?\"version\"\\s*:\\s*\"(\\d+\\.\\d+(?:\\.\\d+)*)\""
+      ],
+      "regexEngine": "js",
+      "server": true
+    },
+    "Gitea": {
+      "cpe": "cpe:2.3:a:gitea:gitea:*:*:*:*:*:*:*:*",
+      "regex": [
+        "Powered by\\s+(?:<a\\b[^<>]{0,200}>)?Gitea(?:</a>)?\\s*(?:<span>\\s*)?Version:\\s*(?:<a\\b[^<>]{0,200}>)?(\\d+\\.\\d+(?:\\.\\d+)*(?:-[0-9a-zA-Z.]+)?)",
+        "(?:href|src)=[\"'](?!(?:https?:)?//)[^\"'\\s>]*theme-gitea-auto\\.css\\?v=(\\d+\\.\\d+(?:\\.\\d+)*)"
+      ],
+      "regexEngine": "js",
+      "server": true
+    },
+    "TIBCO JasperReports Server": {
+      "cpe": "cpe:2.3:a:tibco:jasperreports_server:*:*:*:*:*:*:*:*",
+      "regex": [
+        "\"version\"\\s*:\\s*\"(\\d+\\.\\d+(?:\\.\\d+)*)\"[\\s\\S]{0,250}?\"edition\"\\s*:\\s*\"(?:PRO|CE)\"[\\s\\S]{0,250}?\"build\"\\s*:\\s*\"\\d{8}_\\d{4}\"",
+        "\"edition\"\\s*:\\s*\"(?:PRO|CE)\"[\\s\\S]{0,250}?\"version\"\\s*:\\s*\"(\\d+\\.\\d+(?:\\.\\d+)*)\"[\\s\\S]{0,250}?\"build\"\\s*:\\s*\"\\d{8}_\\d{4}\""
+      ],
       "regexEngine": "js",
       "server": true
     }

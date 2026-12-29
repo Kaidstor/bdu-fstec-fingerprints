@@ -1,0 +1,332 @@
+[
+  {
+    "id": "password-pusher",
+    "name": "Password Pusher",
+    "cpe": "cpe:2.3:a:apnotic:password_pusher:*:*:*:*:*:*:*:*",
+    "method": "GET",
+    "probePath": "/api/v2/version",
+    "maxBodyBytes": 65536,
+    "rootTrigger": {
+      "description": "Cookie _PasswordPusher_session или ссылка на apnotic.com / PasswordPusher (если версия не извлечена пассивно из футера).",
+      "cookieRegex": "\\b_PasswordPusher_session=",
+      "bodyRegex": "https?://(?:www\\.)?apnotic\\.com\\b|https?://(?:github\\.com/pglombardo/PasswordPusher|docs\\.pwpush\\.com)\\b",
+      "skipIfPassiveRegex": "https?://(?:www\\.)?apnotic\\.com[^<>]{0,200}>Apnotic</a>\\s*(?:&middot;|·)\\s*v(\\d+\\.\\d+\\.\\d+)"
+    },
+    "extract": {
+      "format": "json",
+      "jsonPath": "application_version",
+      "versionPattern": "^v?(\\d+\\.\\d+\\.\\d+(?:\\.\\d+)?)(?:[-+][^\\s]*)?$",
+      "notes": "Требует наличие поля api_version или edition в JSON-ответе."
+    }
+  },
+  {
+    "id": "nightingale",
+    "name": "Nightingale (n9e)",
+    "cpe": "cpe:2.3:a:ccfos:nightingale:*:*:*:*:*:*:*:*",
+    "method": "GET",
+    "probePath": "/api/n9e/versions",
+    "maxBodyBytes": 65536,
+    "rootTrigger": {
+      "description": "Маркер Loading Nightingale на корневой странице.",
+      "bodyRegex": "Loading Nightingale"
+    },
+    "extract": {
+      "format": "json",
+      "jsonPath": "dat.version",
+      "versionPattern": "^v?(\\d+\\.\\d+\\.\\d+(?:\\.\\d+)?)(?:[-+][^\\s]*)?$",
+      "notes": "Проверяет наличие ключа dat.github_verison / dat.github_version для исключения FP."
+    }
+  },
+  {
+    "id": "ivanti-connect-secure",
+    "name": "Ivanti / Pulse Connect Secure",
+    "cpe": "cpe:2.3:a:ivanti:connect_secure:*:*:*:*:*:*:*:*",
+    "method": "GET",
+    "probePath": "/dana-na/nc/nc_gina_ver.txt",
+    "maxBodyBytes": 65536,
+    "rootTrigger": {
+      "description": "Same-origin путь/редирект /dana-na/ или явный маркер Pulse Secure / Ivanti Connect Secure.",
+      "pathOrLocationRegex": "/dana-na/",
+      "bodyRegex": "/dana-na/|\\b(?:Pulse\\s+Secure|Ivanti\\s+Connect\\s+Secure)\\b"
+    },
+    "extract": {
+      "format": "text",
+      "versionPattern": "NAME=[\"']ProductVersion[\"']\\s+VALUE=[\"'](\\d+\\.\\d+(?:\\.\\d+)*(?:R\\d+(?:\\.\\d+)?)?)[\"']"
+    }
+  },
+  {
+    "id": "autograph-web",
+    "name": "AutoGRAPH Web",
+    "cpe": "cpe:2.3:a:technokom:autograph_web:*:*:*:*:*:*:*:*",
+    "method": "GET",
+    "probePath": "/ServiceAPI/v1/swagger.json",
+    "maxBodyBytes": 524288,
+    "rootTrigger": {
+      "description": "Путь /ServiceJSON/ или /AutoGRAPH/ (регистрозависимое слово AutoGRAPH, чтобы избежать совпадений с английским autograph).",
+      "pathOrLocationRegex": "/(?:ServiceJSON|AutoGRAPH)/",
+      "bodyRegex": "\\bAutoGRAPH\\b"
+    },
+    "extract": {
+      "format": "json",
+      "jsonPath": "info.version",
+      "versionPattern": "^(20\\d{2}\\.\\d+(?:\\.\\d+)*)$",
+      "notes": "Дополнительно проверяет info.title содержит AutoGRAPH."
+    }
+  },
+  {
+    "id": "squadus",
+    "name": "Squadus (MyOffice)",
+    "cpe": "cpe:2.3:a:myoffice:squadus:*:*:*:*:*:*:*:*",
+    "method": "GET",
+    "probePath": "/api/info",
+    "maxBodyBytes": 65536,
+    "rootTrigger": {
+      "description": "Наличие __meteor_runtime_config__ одновременно с брендом Squadus / MySquadus / МойСквадус (отсекает обычный Rocket.Chat).",
+      "bodyRegex": "__meteor_runtime_config__"
+    },
+    "extract": {
+      "format": "json",
+      "jsonPath": "squadus | release",
+      "versionPattern": "^v?(\\d+\\.\\d+(?:\\.\\d+)*)(?:-[^\\s]*)?$",
+      "notes": "Не использует общий ключ version (он относится к ядру Rocket.Chat); требует явный маркер squadus."
+    }
+  },
+  {
+    "id": "svace",
+    "name": "Svace Server (ISP RAS)",
+    "cpe": "cpe:2.3:a:ispras:svace:*:*:*:*:*:*:*:*",
+    "method": "GET",
+    "probePath": "/api/public/server/info",
+    "maxBodyBytes": 65536,
+    "rootTrigger": {
+      "description": "Meta-описание Svace History Server Web UI, заголовок Connecting to Svace Server или связка same-origin /api/auth_init.js + svacer.",
+      "bodyRegex": "<meta\\b(?=[^<>]{0,500}\\bname=[\"']description[\"'])(?=[^<>]{0,500}\\bcontent=[\"']Svace History Server Web UI[\"'])[^<>]{0,500}>|<title>\\s*Connecting to Svace Server\\s*</title>"
+    },
+    "extract": {
+      "format": "json",
+      "jsonPath": "version",
+      "versionPattern": "^(\\d+\\.\\d+(?:\\.\\d+)*)$",
+      "notes": "Нормализует дефисы вида 13-0-0 -> 13.0.0; требует наличие grpc_port или rest_port."
+    }
+  },
+  {
+    "id": "photonic-wp",
+    "name": "Photonic Gallery & Lightbox (WordPress)",
+    "cpe": "cpe:2.3:a:aquoid:photonic:*:*:*:*:*:*:*:*",
+    "method": "GET",
+    "probePath": "/wp-content/plugins/photonic/readme.txt",
+    "maxBodyBytes": 65536,
+    "rootTrigger": {
+      "description": "Same-origin ссылка на /wp-content/plugins/photonic/ в HTML.",
+      "bodyRegex": "(?:href|src)=[\"'](?!(?:https?:)?//)[^\"'\\s>]*/wp-content/plugins/photonic/"
+    },
+    "extract": {
+      "format": "text",
+      "versionPattern": "===\\s*Photonic Gallery & Lightbox[\\s\\S]{0,600}?Stable tag:\\s*(\\d+\\.\\d+(?:\\.\\d+)*)"
+    }
+  },
+  {
+    "id": "metabase",
+    "name": "Metabase",
+    "cpe": "cpe:2.3:a:metabase:metabase:*:*:*:*:*:*:*:*",
+    "method": "GET",
+    "probePath": "/api/session/properties",
+    "maxBodyBytes": 65536,
+    "rootTrigger": {
+      "description": "Cookie metabase.DEVICE, script#_metabaseBootstrap или <title>Metabase</title> (если версия не получена пассивно из x-metabase-version / bootstrap).",
+      "cookieRegex": "\\bmetabase\\.DEVICE=",
+      "bodyRegex": "<script\\b(?=[^<>]{0,500}\\bid=[\"']_metabaseBootstrap[\"'])[^<>]{0,500}>|<title>\\s*Metabase\\s*</title>",
+      "skipIfPassiveRegex": "<script\\b(?=[^<>]{0,500}\\bid=[\"']_metabaseBootstrap[\"'])[^<>]{0,500}>[^<]{0,16000}?\"version\"\\s*:\\s*\\{[^}]{0,300}?\"tag\"\\s*:\\s*\"v?\\d+\\.\\d+\\.\\d+(?:\\.\\d+)?\""
+    },
+    "extract": {
+      "format": "json",
+      "jsonPath": "version.tag",
+      "versionPattern": "^v?(\\d+\\.\\d+\\.\\d+(?:\\.\\d+)?)(?:[-+][^\\s]*)?$"
+    }
+  },
+  {
+    "id": "zulip-server",
+    "name": "Zulip Server",
+    "cpe": "cpe:2.3:a:zulip:zulip_server:*:*:*:*:*:*:*:*",
+    "method": "GET",
+    "probePath": "/api/v1/server_settings",
+    "maxBodyBytes": 65536,
+    "rootTrigger": {
+      "description": "OpenGraph og:site_name=Zulip, логотип /images/logo/zulip-icon-128x128.png или элементы интерфейса Zulip.",
+      "bodyRegex": "<meta\\b(?=[^<>]{0,500}\\bproperty=[\"']og:site_name[\"'])(?=[^<>]{0,500}\\bcontent=[\"']Zulip[\"'])[^<>]{0,500}>|/images/logo/zulip-icon-128x128\\.png|<h1\\s+class=[\"']get-started[\"']>\\s*Log in to Zulip\\s*</h1>"
+    },
+    "extract": {
+      "format": "json",
+      "jsonPath": "zulip_version",
+      "versionPattern": "^(\\d+\\.\\d+(?:\\.\\d+)?)(?:[-+][^\\s]*)?$",
+      "notes": "Отбрасывает -dev сборки (/-dev\\b/i) и требует числовой zulip_feature_level."
+    }
+  },
+  {
+    "id": "apache-pinot",
+    "name": "Apache Pinot",
+    "cpe": "cpe:2.3:a:apache:pinot:*:*:*:*:*:*:*:*",
+    "method": "GET",
+    "probePath": "/version",
+    "maxBodyBytes": 65536,
+    "rootTrigger": {
+      "description": "Заголовок Apache Pinot или Pinot Controller UI.",
+      "bodyRegex": "<title>\\s*Apache Pinot\\s*</title>|content=[\"']Pinot Controller UI[\"']|Please enable JavaScript to use Apache Pinot UI"
+    },
+    "extract": {
+      "format": "json",
+      "jsonPath": "pinot-controller | pinot-broker | pinot-server | pinot-core",
+      "versionPattern": "^v?(\\d+\\.\\d+\\.\\d+(?:\\.\\d+)?)(?:[-+][^\\s]*)?$"
+    }
+  },
+  {
+    "id": "netmaker",
+    "name": "Netmaker",
+    "cpe": "cpe:2.3:a:gravitl:netmaker:*:*:*:*:*:*:*:*",
+    "method": "GET",
+    "probePath": "/api/server/status",
+    "maxBodyBytes": 65536,
+    "rootTrigger": {
+      "description": "Meta description The management UI for Netmaker или noscript-заглушка Netmaker UI.",
+      "bodyRegex": "<meta\\b(?=[^<>]{0,500}\\bname=[\"']description[\"'])(?=[^<>]{0,500}\\bcontent=[\"']The management UI for Netmaker\\.[^\"']*[\"'])[^<>]{0,500}>|Please enable JavaScript to run <a\\b[^<>]{0,200}\\bhref=['\"]https://docs\\.netmaker\\.org['\"][^<>]{0,200}>Netmaker\\.?</a>"
+    },
+    "extract": {
+      "format": "json",
+      "jsonPath": "version",
+      "versionPattern": "^v?(\\d+\\.\\d+\\.\\d+(?:\\.\\d+)?)(?:[-+][^\\s]*)?$",
+      "notes": "Требует булево поле db_connected или broker_connected."
+    }
+  },
+  {
+    "id": "gitea",
+    "name": "Gitea",
+    "cpe": "cpe:2.3:a:gitea:gitea:*:*:*:*:*:*:*:*",
+    "method": "GET",
+    "probePath": "/api/v1/version",
+    "maxBodyBytes": 65536,
+    "rootTrigger": {
+      "description": "Cookie i_like_gitea или мета-теги/футер Gitea (исключая Forgejo и случаи, когда версия уже видна пассивно).",
+      "cookieRegex": "\\bi_like_gitea=",
+      "bodyRegex": "<meta\\b(?=[^<>]{0,500}\\bname=[\"']application-name[\"'])(?=[^<>]{0,500}\\bcontent=[\"']Gitea[\"'])[^<>]{0,500}>|<a\\b[^<>]{0,200}\\bhref=[\"']https?://(?:about\\.gitea\\.com|gitea\\.io)/?[\"'][^<>]{0,200}>[^<]*Powered by Gitea",
+      "skipIfPassiveRegex": "Powered by\\s+(?:<a\\b[^<>]{0,200}>)?Gitea(?:</a>)?\\s*(?:<span>\\s*)?Version:\\s*(?:<a\\b[^<>]{0,200}>)?\\d+\\.\\d+|theme-gitea-auto\\.css\\?v=\\d+\\.\\d+"
+    },
+    "extract": {
+      "format": "json",
+      "jsonPath": "version",
+      "versionPattern": "^v?(\\d+\\.\\d+\\.\\d+(?:\\.\\d+)?)(?:[-+][^\\s]*)?$"
+    }
+  },
+  {
+    "id": "jasperreports-server",
+    "name": "TIBCO JasperReports Server",
+    "cpe": "cpe:2.3:a:tibco:jasperreports_server:*:*:*:*:*:*:*:*",
+    "method": "GET",
+    "probePath": "/jasperserver/rest_v2/serverInfo",
+    "probePathDynamic": "Если путь или same-origin Location начинается с /jasperserver-pro/, запрашивается /jasperserver-pro/rest_v2/serverInfo.",
+    "maxBodyBytes": 65536,
+    "rootTrigger": {
+      "description": "Same-origin путь/редирект /jasperserver(-pro)/ или заголовок TIBCO JasperReports Server / Jaspersoft: Login.",
+      "pathOrLocationRegex": "/jasperserver(?:-pro)?(?:/|$)",
+      "bodyRegex": "<title>\\s*(?:TIBCO\\s+JasperReports\\s+Server|Jaspersoft:\\s*Login)[^<]*</title>|(?:href|src|action)=[\"'](?!(?:https?:)?//)/jasperserver(?:-pro)?/"
+    },
+    "extract": {
+      "format": "json_or_xml",
+      "jsonPath": "version",
+      "versionPattern": "^(\\d+\\.\\d+(?:\\.\\d+)*)$",
+      "notes": "Поддерживает JSON и XML (<serverInfo><version>...); требует валидный edition (PRO/CE) или build (YYYYMMDD_HHMM)."
+    }
+  },
+  {
+    "id": "nginx-module-vts",
+    "name": "nginx-module-vts",
+    "cpe": "cpe:2.3:a:vozlt:nginx-module-vts:*:*:*:*:*:*:*:*",
+    "method": "GET",
+    "probePath": "/format/json",
+    "probePathDynamic": "Строится как <normalized_current_pathname>/format/json строго в пределах того же origin (защита от //evil).",
+    "maxBodyBytes": 65536,
+    "rootTrigger": {
+      "description": "Заголовок nginx vhost traffic status monitor + переменная vtsStatusURI в HTML.",
+      "bodyRegex": "<title>\\s*nginx vhost traffic status monitor\\s*</title>"
+    },
+    "extract": {
+      "format": "json",
+      "jsonPath": "moduleVersion",
+      "versionPattern": "^v?(\\d+\\.\\d+\\.\\d+(?:\\.\\d+)?)(?:[-+][^\\s]*)?$",
+      "notes": "Требует наличие nginxVersion или hostName в JSON."
+    }
+  },
+  {
+    "id": "zyxel-zld",
+    "name": "Zyxel ZLD (17 models)",
+    "vendor": "zyxel",
+    "models": {
+      "NXC2500": "cpe:2.3:a:zyxel:nxc2500:*:*:*:*:*:*:*:*",
+      "NXC5500": "cpe:2.3:a:zyxel:nxc5500:*:*:*:*:*:*:*:*",
+      "UAG2100": "cpe:2.3:a:zyxel:uag2100:*:*:*:*:*:*:*:*",
+      "UAG4100": "cpe:2.3:a:zyxel:uag4100:*:*:*:*:*:*:*:*",
+      "USG110": "cpe:2.3:a:zyxel:usg110:*:*:*:*:*:*:*:*",
+      "USG1100": "cpe:2.3:a:zyxel:usg1100:*:*:*:*:*:*:*:*",
+      "USG1900": "cpe:2.3:a:zyxel:usg1900:*:*:*:*:*:*:*:*",
+      "USG20-VPN": "cpe:2.3:a:zyxel:usg20-vpn:*:*:*:*:*:*:*:*",
+      "USG20W-VPN": "cpe:2.3:a:zyxel:usg20w-vpn:*:*:*:*:*:*:*:*",
+      "USG210": "cpe:2.3:a:zyxel:usg210:*:*:*:*:*:*:*:*",
+      "USG2200": "cpe:2.3:a:zyxel:usg2200:*:*:*:*:*:*:*:*",
+      "USG2200-VPN": "cpe:2.3:a:zyxel:usg2200-vpn:*:*:*:*:*:*:*:*",
+      "USG310": "cpe:2.3:a:zyxel:usg310:*:*:*:*:*:*:*:*",
+      "USG40": "cpe:2.3:a:zyxel:usg40:*:*:*:*:*:*:*:*",
+      "USG40W": "cpe:2.3:a:zyxel:usg40w:*:*:*:*:*:*:*:*",
+      "USG60": "cpe:2.3:a:zyxel:usg60:*:*:*:*:*:*:*:*",
+      "USG60W": "cpe:2.3:a:zyxel:usg60w:*:*:*:*:*:*:*:*"
+    },
+    "method": "GET",
+    "probePath": "/ext-js/app/common/zld_product_spec.js",
+    "maxBodyBytes": 65536,
+    "rootTrigger": {
+      "description": "Same-origin скрипт /ext-js/app/common/(zld_product_spec|zyFunction).js либо точный <title> одной из 17 моделей + маркер zyxel_style1 / weblogin.cgi / 2FA-access.cgi.",
+      "bodyRegex": "<script\\b[^<>]{0,500}\\bsrc=[\"'](?!(?:https?:)?//)(?:[^\"'<>\\s]{0,200}/)?ext-js/app/common/(?:zld_product_spec|zyFunction)\\.js(?:\\?[^\"'<>]{0,120})?[\"']"
+    },
+    "extract": {
+      "format": "js",
+      "modelRegex": "\\bZLDSYSPARM_PRODUCT_NAME1\\s*=\\s*[\"']([^\"'\\r\\n]{1,64})[\"']",
+      "versionPattern": "\\bZLDCONFIG_CLOUD_HELP_VERSION\\s*=\\s*(?:[\"'](\\d+\\.\\d+(?:\\.\\d+)*)[\"']|(\\d+\\.\\d+(?:\\.\\d+)*)(?=\\s*(?:;|$|\\r|\\n)))",
+      "notes": "Строгое сопоставление модели по словарю (исключает коллизии USG110/USG1100, USG40/USG40W, USG2200/USG2200-VPN и неподдерживаемые ATP/VPN50)."
+    }
+  },
+  {
+    "id": "netgear-currentsetting",
+    "name": "NETGEAR Routers & Orbi (17 models)",
+    "vendor": "netgear",
+    "models": {
+      "D3600": "cpe:2.3:a:netgear:d3600:*:*:*:*:*:*:*:*",
+      "D6000": "cpe:2.3:a:netgear:d6000:*:*:*:*:*:*:*:*",
+      "D6100": "cpe:2.3:a:netgear:d6100:*:*:*:*:*:*:*:*",
+      "D7800": "cpe:2.3:a:netgear:d7800:*:*:*:*:*:*:*:*",
+      "DC112A": "cpe:2.3:a:netgear:dc112a:*:*:*:*:*:*:*:*",
+      "R6230": "cpe:2.3:a:netgear:r6230:*:*:*:*:*:*:*:*",
+      "R6400": "cpe:2.3:a:netgear:r6400:*:*:*:*:*:*:*:*",
+      "R6700v3": "cpe:2.3:a:netgear:r6700v3:*:*:*:*:*:*:*:*",
+      "R7000": "cpe:2.3:a:netgear:r7000:*:*:*:*:*:*:*:*",
+      "R7500v2": "cpe:2.3:a:netgear:r7500v2:*:*:*:*:*:*:*:*",
+      "R7800": "cpe:2.3:a:netgear:r7800:*:*:*:*:*:*:*:*",
+      "R8000": "cpe:2.3:a:netgear:r8000:*:*:*:*:*:*:*:*",
+      "RBR20": "cpe:2.3:a:netgear:rbr20:*:*:*:*:*:*:*:*",
+      "RBR50": "cpe:2.3:a:netgear:rbr50:*:*:*:*:*:*:*:*",
+      "RBS20": "cpe:2.3:a:netgear:rbs20:*:*:*:*:*:*:*:*",
+      "RBS50": "cpe:2.3:a:netgear:rbs50:*:*:*:*:*:*:*:*",
+      "XR300": "cpe:2.3:a:netgear:xr300:*:*:*:*:*:*:*:*"
+    },
+    "method": "GET",
+    "probePath": "/currentsetting.htm",
+    "maxBodyBytes": 16384,
+    "rootTrigger": {
+      "description": "Заголовок WWW-Authenticate: Basic realm=\"NETGEAR ...\" (включая NETGEAR Orbi для RBR/RBS).",
+      "headerRegex": "Basic\\s+realm=[\"']?NETGEAR\\s+(?:Orbi|[A-Z0-9-]+)"
+    },
+    "extract": {
+      "format": "text",
+      "modelRegex": "^Model=([A-Za-z0-9-]+)[ \\t]*$",
+      "versionPattern": "^Firmware=V?(\\d+\\.\\d+\\.\\d+(?:\\.\\d+)?)(?:[_-][^\\s]*)?(?:WW|NA|PR)?[ \\t]*$",
+      "notes": "Строгое сопоставление модели по словарю (отбрасывает R7000P, R6400v2, R8000P, R6700, RBK50)."
+    }
+  }
+]
